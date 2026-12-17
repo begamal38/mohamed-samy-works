@@ -67,6 +67,7 @@
           "@id": "https://www.mohamedsamyworks.com/#organization",
           "name": "Mohamed Samy Works",
           "alternateName": ["Sam Works", "محمد سامي", "Mohamed Samy"],
+          "disambiguatingDescription": "Civil engineering and interior finishing studio founded by Eng. Mohamed Samy, a civil engineer and interior designer based in Beni Suef, Egypt.",
           "url": "https://www.mohamedsamyworks.com/",
           "logo": {
             "@type": "ImageObject",
@@ -76,12 +77,23 @@
           },
           "image": "https://www.mohamedsamyworks.com/assets/v2/og-cover.jpg",
           "telephone": "+201159308831",
-          "description": "Civil engineering and interior architecture studio in Egypt specializing in turnkey residential and commercial finishing across Beni Suef, Sheikh Zayed, and Cairo.",
+          "slogan": "Designing spaces that tell your story.",
+          "knowsLanguage": ["ar", "en"],
+          "description": "Civil engineering and interior architecture studio in Beni Suef, Egypt specializing in turnkey residential and commercial finishing across Beni Suef, Sheikh Zayed, and Cairo.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Beni Suef",
+            "addressRegion": "Beni Suef Governorate",
+            "addressCountry": "EG"
+          },
           "founder": {
             "@type": "Person",
             "@id": "https://www.mohamedsamyworks.com/#founder",
             "name": "Mohamed Samy",
-            "jobTitle": "Civil Engineer & Interior Designer"
+            "jobTitle": "Civil Engineer & Interior Designer",
+            "disambiguatingDescription": "Egyptian civil engineer and interior designer from Beni Suef; founder of Mohamed Samy Works.",
+            "worksFor": { "@id": "https://www.mohamedsamyworks.com/#organization" },
+            "knowsLanguage": ["ar", "en"]
           },
           "areaServed": [
             { "@type": "City", "name": "Beni Suef" },
@@ -98,11 +110,20 @@
             "Lighting Design",
             "Mega Slab Porcelain Installation"
           ],
+          "subjectOf": {
+            "@type": "NewsArticle",
+            "headline": "محمد سامي: خطواتك الأولى نحو التشطيبات الراقية والديكور العصري",
+            "url": "https://www.algomhoriaalyoum.com/2024/11/blog-post_28.html",
+            "inLanguage": "ar",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Al Gomhoria Al Youm"
+            }
+          },
           "sameAs": [
             "https://www.facebook.com/mohamedsamyworks/",
             "https://www.instagram.com/mohamedsamyworks/",
-            "https://www.tiktok.com/@mohamedsamyworks",
-            "https://www.algomhoriaalyoum.com/2024/11/blog-post_28.html"
+            "https://www.tiktok.com/@mohamedsamyworks"
           ]
         },
         {
@@ -110,7 +131,7 @@
           "@id": "https://www.mohamedsamyworks.com/#website",
           "url": "https://www.mohamedsamyworks.com/",
           "name": "Mohamed Samy Works",
-          "inLanguage": "en",
+          "inLanguage": ["en", "ar"],
           "publisher": {
             "@id": "https://www.mohamedsamyworks.com/#organization"
           }
@@ -118,7 +139,7 @@
         {
           "@type": "CollectionPage",
           "@id": "https://www.mohamedsamyworks.com/#portfolio",
-          "url": "https://www.mohamedsamyworks.com/#works",
+          "url": "https://www.mohamedsamyworks.com/works",
           "name": "Mohamed Samy Works — Executed Residential & Commercial Portfolio",
           "isPartOf": { "@id": "https://www.mohamedsamyworks.com/#website" },
           "mainEntity": {
@@ -549,7 +570,7 @@
           <div class="absolute top-0 left-0 w-1.5 h-full bg-crimson"></div>
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
             <div class="text-xs font-semibold tracking-[0.28em] uppercase text-neutral-400">
-              02 / Engineering Philosophy &amp; Finishing Method
+              Engineering Philosophy &amp; Finishing Method
             </div>
             <span class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-crimson font-semibold">
               <span class="w-2 h-2 rounded-full bg-crimson shrink-0"></span>
@@ -628,7 +649,7 @@
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-el">
           <div class="max-w-2xl">
             <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-3">
-              03 / Executed Portfolio · Real Site Photography
+              Executed Portfolio · Real Site Photography
             </div>
             <h2 class="text-3xl sm:text-5xl font-extralight tracking-tight text-white">
               Where Ideas Become <span class="font-semibold">Spaces</span>
@@ -670,7 +691,7 @@
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal-el">
           <div class="max-w-3xl">
             <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-3">
-              04 / Visual Storytelling &amp; Site Reels
+              Visual Storytelling &amp; Site Reels
             </div>
             <h2 class="text-3xl sm:text-5xl font-extralight tracking-tight text-white mb-4">
               Featured <span class="font-semibold">Campaigns</span>
@@ -715,24 +736,25 @@
           <div class="lg:col-span-7 space-y-8 reveal-el">
             <div class="glass-panel rounded-3xl p-8 sm:p-12">
               <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-3">
-                05 / The Architect &amp; Studio
+                The Architect &amp; Studio
               </div>
               <h2 class="text-3xl sm:text-5xl font-extralight tracking-tight text-white mb-6">
                 About <span class="font-semibold">Mohamed Samy</span>
               </h2>
               <div class="space-y-4 text-sm sm:text-base text-neutral-300 font-light leading-relaxed">
                 <p>
-                  <strong class="text-white font-medium">Mohamed Samy</strong> is a civil engineer and interior designer based in Egypt, blending structural precision with artistic vision to craft spaces that balance durability, comfort, and timeless visual impact.
+                  <strong class="text-white font-medium">Mohamed Samy</strong> is a civil engineer and interior designer based in Beni Suef, Egypt, blending structural precision with artistic vision to craft spaces that balance durability, comfort, and timeless visual impact.
                 </p>
                 <p>
                   Backed by hands-on civil engineering site execution, his studio brings more than a decade of finishing and décor experience (as featured in Al Gomhoria Al Youm) to residential apartments, duplexes, villas, and commercial hospitality projects across <span class="text-white">Beni Suef, Sheikh Zayed, and Cairo</span>.
                 </p>
                 <p>
-                  Standout completed works include <span class="text-white">After 8 Cafe, BUNO Cafe, a 60 m² raw-to-turnkey apartment in Mokattam delivered in 45 days, Pyramids Heights Compound – Sheikh Zayed, Zahraa El-Maadi – Al Yasmeen, Makkah Compound, and El Nile Corniche – Beni Suef</span>.
+                  Standout completed works include <span class="text-white">After 8 Cafe, BUNO Cafe, a 60 m² raw-to-turnkey apartment in Mokattam delivered in 45 days, Pyramids Heights Compound – Sheikh Zayed, Zahraa El-Maadi – Al Yasmeen, Makkah Compound, and Kornish Beni Suef</span>.
                 </p>
                 <p>
                   Every project is managed end-to-end — from raw brick inspection, MEP rough-ins, and plastering through lighting calibration, stone and timber joinery, and millimetre-checked handover.
                 </p>
+                <p lang="ar" dir="rtl" class="text-sm sm:text-base text-neutral-300 font-light leading-relaxed">محمد سامي ووركس استوديو للهندسة المدنية والتصميم الداخلي مقرّه بني سويف. يتولى المهندس محمد سامي تشطيب الشقق والفلل والدوبلكس والمشروعات التجارية من الطوب الأحمر حتى التسليم، بإشراف هندسي في الموقع، في بني سويف والشيخ زايد والقاهرة. من أعماله المنفذة: كافيه After 8 وكافيه BUNO في بني سويف، وشقة 140 م² في كمبوند One Kattameya، وشقة 60 م² في المقطم تم تسليمها خلال 45 يومًا.</p>
               </div>
 
               <!-- 4-Step Execution Workflow -->
@@ -922,12 +944,30 @@
     <span>WhatsApp</span>
   </a>
 
+  <!-- SEO-STATIC:START -->
   <noscript>
     <div class="max-w-4xl mx-auto p-6 text-neutral-200 text-sm">
       <h2>Mohamed Samy Works — Civil Engineering &amp; Interior Architecture</h2>
-      <p>Executed residential and commercial portfolio across Beni Suef, Sheikh Zayed, and Cairo: One Kattameya Apartment — 140 m², After 8 Cafe, Pyramids Heights Compound, BUNO Cafe, Zahraa El-Maadi – Al Yasmeen, East Nile – First District, Makkah Compound – East Nile, Al Rawda District, Al-Narges Compound, and Kornish Beni Suef.</p>
+      <p>Beni Suef-based civil engineering and interior architecture studio led by Eng. Mohamed Samy — core-to-key residential and commercial finishing across Beni Suef, Sheikh Zayed, and Cairo.</p>
+      <p lang="ar" dir="rtl">محمد سامي ووركس استوديو للهندسة المدنية والتصميم الداخلي مقرّه بني سويف. يتولى المهندس محمد سامي تشطيب الشقق والفلل والدوبلكس والمشروعات التجارية من الطوب الأحمر حتى التسليم، بإشراف هندسي في الموقع، في بني سويف والشيخ زايد والقاهرة. من أعماله المنفذة: كافيه After 8 وكافيه BUNO في بني سويف، وشقة 140 م² في كمبوند One Kattameya، وشقة 60 م² في المقطم تم تسليمها خلال 45 يومًا.</p>
+      <ul>
+        <li><a href="/works/one-kattameya-cairo">One Kattameya Apartment — 140 m²</a> — Residential, Cairo, 2026: A 140 m² three-bedroom apartment in One Kattameya Compound, Cairo (December 2026), featuring medium residential finishing with Spanish 60×120 porcelain, walnut &amp; beige HPL paneling, El-Sherif Curtain Wall glazing, and a 360° rotating TV divider.</li>
+        <li><a href="/works/after-8-cafe">After 8 Cafe</a> — Commercial, Beni Suef, 2026: Contemporary café in Beni Suef combining a steel-and-glass skylight patio, bold burgundy seating, micro-cement columns, and the timber-clad After 8 Secret Room.</li>
+        <li><a href="/works/sage-peach-kitchen">Sage &amp; Peach Kitchen</a> — Residential, Egypt, 2026: One of the studio’s latest completed kitchens (January 2026), built with Kabine Woodworks: sage-green and soft peach cabinetry, granite worktops, warm under-cabinet light and a built-in corner bench.</li>
+        <li><a href="/works/mokattam-cairo">Mokattam Apartment</a> — Residential, Cairo, 2025: A 60 m² apartment in Mokattam, Cairo, taken from raw brick and plaster to a fully finished home in 45 days, with every decision planned within the client’s budget.</li>
+        <li><a href="/works/buno-cafe">BUNO Cafe</a> — Commercial, Beni Suef, 2025: Signature Beni Suef café uniting a curved white sculptural facade canopy and outdoor bistro terrace with warm timber, raw concrete, and matte-black metalwork inside.</li>
+        <li><a href="/works/al-rawda-district">Al Rawda District – Beni Suef</a> — Residential, Beni Suef, 2025: Crisp contemporary apartment in Al Rawda featuring seamless timber slat wall-to-ceiling detailing, muted sage fluted corridor doors, matte-black handles, and calm perimeter lighting.</li>
+        <li><a href="/works/pyramids-heights">Pyramids Heights Compound</a> — Residential, Sheikh Zayed, 2024: Sheikh Zayed residence featuring veined marble-look porcelain reception, suspended black magnetic ceiling tracks, backlit timber display, and tailored dark-stone bathrooms.</li>
+        <li><a href="/works/al-narges-new-cairo">Al-Narges Compound</a> — Residential, Cairo, 2024: New Cairo apartment defined by walnut-veneer doors, vertical slatted timber panels with globe sconces, linear recessed ceiling lighting, and backlit circular bath mirrors.</li>
+        <li><a href="/works/makkah-compound">Makkah Compound – East Nile</a> — Residential, Beni Suef, 2023: Open-plan Beni Suef compound residence pairing classic moulded wall panels, deep forest-green fluted accents, continuous marble-veined porcelain, and warm perimeter coves.</li>
+        <li><a href="/works/zahraa-el-maadi">Zahraa El-Maadi – Al Yasmeen</a> — Residential, Cairo, 2023: Cairo apartment in Al Yasmeen Compound bridging modern everyday living and a formal salon around a custom walnut slatted media divider and marble-veined flooring.</li>
+        <li><a href="/works/east-nile-first">East Nile – First District</a> — Residential, Beni Suef, 2023: Multi-level Beni Suef duplex anchored by a sweeping curved marble staircase with wrought-iron &amp; timber handrail beneath a crisp recessed black ceiling track frame.</li>
+        <li><a href="/works/kornish-beni-suef">Kornish Beni Suef</a> — Residential, Beni Suef, 2022: Luxury multi-level duplex along El Nile Corniche in Beni Suef featuring dark Emperador marble stairs with step LEDs, frameless glass &amp; brass balustrade, and fluted timber cladding.</li>
+      </ul>
+      <nav><a href="/">Home</a> · <a href="/works">Works (12)</a> · <a href="/campaigns">Campaigns</a> · <a href="/method">Method</a> · <a href="/about">About &amp; Contact</a></nav>
     </div>
   </noscript>
+  <!-- SEO-STATIC:END -->
 
   <!-- UNIFIED FULL-VIEWPORT ARCHITECTURAL PHOTO GALLERY (True Zoom & Pan — Zero Nested Modals) -->
   <div id="project-modal" class="hidden fixed inset-0 z-50 bg-[#080808] text-white flex flex-col select-none" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -1493,6 +1533,10 @@
         { num: '09', date: 'Dec 2025', tag: 'Raw to Handover', title: '45 Days in Mokattam', hook: '45 يوم غيّروا شكل المكان بالكامل!', desc: 'A 60 m² apartment taken from raw brick to a finished home, within the client’s budget.', thumb: '/assets/v2/camp/821792230828946.webp', fb: 'https://www.facebook.com/watch/?v=821792230828946', projectId: 'mokattam-cairo' }
       ];
 
+      function projectTitle(p) {
+        return (p.title.includes(p.city) ? p.title : p.title + ' · ' + p.city) + ' — Mohamed Samy Works';
+      }
+
       // ==========================================
       // 2. RENDER PROJECTS & CAMPAIGNS + FILTERS
       // ==========================================
@@ -1500,6 +1544,7 @@
       let activeCity = 'all';
       let activeModalProject = null;
       let activeSceneAccentHex = 0xff1e1e;
+      let currentView = 'home';
 
       // Light 800px copies for cards & thumbnails; full-size files load only in the zoom stage
       const sm = (src) => src.replace('/assets/v2/', '/assets/v2/sm/');
@@ -1919,6 +1964,11 @@
         setModalTab('overview');
         if (!modal.classList.contains('hidden')) {} else modalReturnPath = location.pathname === '/works/' + proj.id ? '/works' : location.pathname + location.search;
         try { history.replaceState(history.state, '', '/works/' + proj.id); } catch (e) {}
+        document.title = projectTitle(proj);
+        const _descEl = document.querySelector('meta[name="description"]');
+        if (_descEl) _descEl.setAttribute('content', proj.shortDesc);
+        const _canonEl = document.querySelector('link[rel="canonical"]');
+        if (_canonEl) _canonEl.setAttribute('href', 'https://www.mohamedsamyworks.com/works/' + proj.id);
         modal.classList.remove('hidden');
         document.body.style.overflow = 'hidden';
         if (window.lucide) window.lucide.createIcons();
@@ -1932,6 +1982,7 @@
         if (wasOpen && location.pathname.startsWith('/works/')) {
           try { history.replaceState(history.state, '', modalReturnPath); } catch (e) {}
         }
+        if (wasOpen) applyViewMeta(currentView || 'works');
         document.body.style.overflow = '';
       }
 
@@ -2038,8 +2089,6 @@
       });
 
 
-      let currentView = 'home';
-
       // Mobile quick-WhatsApp visibility: after the hero, not over the contact block, never over the gallery
       (function () {
         const fab = document.getElementById('wa-fab');
@@ -2067,7 +2116,7 @@
       const metaDescEl = document.querySelector('meta[name="description"]');
       const canonicalEl = document.querySelector('link[rel="canonical"]');
       const VIEWS = {
-        home: { path: '/', title: document.title, desc: metaDescEl ? metaDescEl.content : '' },
+        home: { path: '/', title: 'Mohamed Samy Works — Civil Engineering & Interior Architecture', desc: 'Mohamed Samy Works — Civil engineer and interior designer in Egypt delivering core-to-key residential and commercial architecture across Beni Suef, Sheikh Zayed, and Cairo. Real executed spaces including After 8 Cafe, BUNO Cafe, Pyramids Heights, and Zahraa El-Maadi.' },
         works: { path: '/works', title: 'Executed Projects (12) — Mohamed Samy Works', desc: '12 executed residential and commercial projects by Mohamed Samy Works in Beni Suef, Cairo and Sheikh Zayed, documented with 179 real site photos. Newest first.' },
         campaigns: { path: '/campaigns', title: 'Site Videos & Campaigns — Mohamed Samy Works', desc: 'Real site videos from the Mohamed Samy Works Facebook page: finishing advice, project reveals and raw-to-turnkey handovers.' },
         method: { path: '/method', title: 'Core-to-Key Finishing Method — Mohamed Samy Works', desc: 'How Mohamed Samy Works finishes a unit: foundation and plastering first, on-site civil supervision, refined material craft and a millimetre-checked handover.' },
@@ -2086,14 +2135,18 @@
         return null;
       }
 
+      function applyViewMeta(view) {
+        const v = VIEWS[view] || VIEWS.home;
+        document.title = v.title;
+        if (metaDescEl) metaDescEl.setAttribute('content', v.desc);
+        if (canonicalEl) canonicalEl.setAttribute('href', SITE + v.path);
+      }
+
       function showView(view) {
         currentView = view;
         document.querySelectorAll('[data-view]').forEach(sec => sec.classList.toggle('hidden', sec.dataset.view !== view));
         document.querySelectorAll('.nav-link[data-route]').forEach(a => a.classList.toggle('is-active', a.dataset.route === view && view !== 'home'));
-        const v = VIEWS[view];
-        document.title = v.title;
-        if (metaDescEl) metaDescEl.setAttribute('content', v.desc);
-        if (canonicalEl) canonicalEl.setAttribute('href', SITE + v.path);
+        applyViewMeta(view);
         window.scrollTo(0, 0);
         updateScrollMetrics();
         window.dispatchEvent(new Event('scroll'));

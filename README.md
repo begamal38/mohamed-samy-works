@@ -9,7 +9,16 @@ Static production website for **Mohamed Samy Works** (`https://www.mohamedsamywo
 - `assets/v2/og-cover.jpg` — 1200×630 share image for Facebook / WhatsApp previews.
 - `assets/v2/site.<hash>.css` — compiled Tailwind CSS (no Tailwind CDN at runtime).
 - `_headers` — caching, HSTS, security headers, `noindex` on `*.pages.dev`.
-- `_redirects` — `/works/<project-id>`, `/about`, `/campaigns`… rewrite to the page; anything else returns `404.html`.
+- `_redirects` — 301 redirects for legacy/alias paths (`/contact`, `/vision`, `/projects`, `/works/al-narges-zayed`); real routes are static `.html` files and anything else returns `404.html`.
+
+## After editing PROJECTS/CAMPAIGNS or any page text
+Run:
+```
+node tools/build-pages.mjs
+```
+This regenerates `works.html`, `campaigns.html`, `method.html`, `about.html`, `works/<id>.html`, `sitemap.xml`, `llms.txt`, and updates the `<!-- SEO-STATIC -->` block in `index.html`.
+- Do not hand-edit generated files (`works.html`, `campaigns.html`, `method.html`, `about.html`, `works/*.html`, `sitemap.xml`, `llms.txt`); always edit `index.html` and re-run `node tools/build-pages.mjs`.
+- Note: project and photo counts (`12` / `179`) are hardcoded in several places in `index.html` and must be updated manually when adding a project.
 
 ## After editing classes in index.html, rebuild the CSS
 ```

@@ -2,12 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.mohamedsamyworks.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r1.webp</image:loc>
       <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/after8_real_1.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_1.webp</image:loc>
@@ -18,16 +22,24 @@
       <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.mohamedsamyworks.com/assets/v2/after8_real_1.webp</image:loc>
-      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_2.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_rawda_1.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_12.webp</image:loc>
       <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_2.webp</image:loc>
-      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_06.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_12.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_maadi_4.webp</image:loc>
@@ -38,44 +50,820 @@
       <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_12.webp</image:loc>
-      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_rawda_1.webp</image:loc>
-      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_06.webp</image:loc>
-      <image:title>Al-Narges Compound — New Cairo — Mohamed Samy Works</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_10.webp</image:loc>
       <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.mohamedsamyworks.com/works</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.mohamedsamyworks.com/campaigns</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.mohamedsamyworks.com/method</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.mohamedsamyworks.com/about</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/one-kattameya-cairo</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r1.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r2.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r3.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r4.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r5.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r6.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r7.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r8.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r9.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kattameya_r10.webp</image:loc>
+      <image:title>One Kattameya Apartment — 140 m² — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/after-8-cafe</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/after8_real_1.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_after8_1.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_after8_2.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_after8_3.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_04.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_05.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_06.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_07.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_09.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_10.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_11.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_13.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_14.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_15.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_16.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_17.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_18.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_after8_19.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/after8_real_2.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/after8_real_3.webp</image:loc>
+      <image:title>After 8 Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/sage-peach-kitchen</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_1.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_2.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_3.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_4.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_5.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_6.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kitchen_7.webp</image:loc>
+      <image:title>Sage &amp; Peach Kitchen — Egypt — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/mokattam-cairo</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_1.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_2.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_3.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_4.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_5.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_6.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_7.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_mokattam_8.webp</image:loc>
+      <image:title>Mokattam Apartment — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/buno-cafe</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_2.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_1.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_3.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_4.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_buno_5.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_06.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_07.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_08.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_09.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_10.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_12.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_13.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_14.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_15.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_buno_16.webp</image:loc>
+      <image:title>BUNO Cafe — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/al-rawda-district</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_rawda_1.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_rawda_2.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_rawda_3.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_rawda_4.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_rawda_05.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_rawda_07.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_rawda_08.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_rawda_09.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_rawda_10.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_rawda_11.webp</image:loc>
+      <image:title>Al Rawda District – Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/pyramids-heights</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_12.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_pyramids_1.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_pyramids_2.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_pyramids_3.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_pyramids_4.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_05.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_06.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_07.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_08.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_09.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_10.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_11.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_13.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_14.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_15.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_16.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_17.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_19.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_20.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_21.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_22.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_23.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_pyramids_24.webp</image:loc>
+      <image:title>Pyramids Heights Compound — Sheikh Zayed — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/al-narges-new-cairo</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_06.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_narges_1.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_narges_2.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_narges_3.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_narges_4.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_05.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_07.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_08.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_10.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_narges_11.webp</image:loc>
+      <image:title>Al-Narges Compound — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/makkah-compound</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_12.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_makkah_1.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_makkah_2.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_makkah_3.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_makkah_4.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_makkah_5.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_06.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_07.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_08.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_09.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_10.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_11.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_makkah_13.webp</image:loc>
+      <image:title>Makkah Compound – East Nile — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/zahraa-el-maadi</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_maadi_4.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_maadi_1.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_maadi_2.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_maadi_3.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_maadi_5.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_06.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_07.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_09.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_10.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_11.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_12.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_13.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_14.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_maadi_15.webp</image:loc>
+      <image:title>Zahraa El-Maadi – Al Yasmeen — Cairo — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/east-nile-first</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_eastnile_3.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_eastnile_1.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_eastnile_2.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_eastnile_4.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_eastnile_5.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_06.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_07.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_08.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_09.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_10.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_11.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_12.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_13.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_14.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_15.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_16.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_17.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_18.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_19.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_20.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_21.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_22.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_23.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_24.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_25.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_28.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_eastnile_29.webp</image:loc>
+      <image:title>East Nile – First District — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.mohamedsamyworks.com/works/kornish-beni-suef</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_10.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_09.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kornish_1.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kornish_2.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kornish_3.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kornish_4.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/proj_kornish_5.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_06.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_07.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_08.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_11.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_12.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_13.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_14.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_15.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_16.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_17.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_18.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_19.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_20.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_22.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mohamedsamyworks.com/assets/v2/p_kornish_23.webp</image:loc>
+      <image:title>Kornish Beni Suef — Beni Suef — Mohamed Samy Works</image:title>
+    </image:image>
   </url>
 </urlset>
