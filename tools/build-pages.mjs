@@ -203,6 +203,14 @@ function buildProjectJsonLd(proj) {
 function applyPageMeta(templateHtml, { urlPath, title, desc, kind, proj = null }) {
   const fullUrl = `${SITE}${urlPath}`;
   let out = templateHtml;
+  // Show this page's own section in the static HTML (index.html ships with Home visible),
+  // so the page reads right before JavaScript runs, without it, and to crawlers.
+  const visibleView = kind === 'project' ? 'works' : kind;
+  out = out.replace(/<section id="([^"]+)" data-view="([^"]+)" class="([^"]*)">/g, (m, id, view, cls) => {
+    const parts = cls.split(/\s+/).filter((c) => c && c !== 'hidden');
+    if (view !== visibleView) parts.unshift('hidden');
+    return `<section id="${id}" data-view="${view}" class="${parts.join(' ')}">`;
+  });
   out = replaceOne(
     out,
     /^<!DOCTYPE html>/,

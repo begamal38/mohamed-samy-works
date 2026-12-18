@@ -477,7 +477,7 @@
   <main class="relative z-10">
 
     <!-- SECTION 1: HERO -->
-    <section id="home" data-view="home" class="min-h-screen flex items-center pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+    <section id="home" data-view="home" class="hidden min-h-screen flex items-center pt-24 pb-16 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full glass-panel text-[11px] tracking-[0.2em] uppercase text-neutral-300">
@@ -579,7 +579,7 @@
     </section>
 
     <!-- HOME: short preview that opens the sub-pages -->
-    <section id="explore" data-view="home" class="pb-24 sm:pb-32 px-4 sm:px-6 lg:px-8">
+    <section id="explore" data-view="home" class="hidden pb-24 sm:pb-32 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto space-y-14">
         <div>
           <div class="flex items-end justify-between gap-4 mb-6">
@@ -712,7 +712,7 @@
     </section>
 
     <!-- SECTION 3: WORKS PORTFOLIO (ALL 12 REAL PROJECTS FROM MOHAMEDSAMYWORKS.COM) -->
-    <section id="works" data-view="works" class="hidden py-24 sm:py-32 px-4 sm:px-6 lg:px-8">
+    <section id="works" data-view="works" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-el">
           <div class="max-w-2xl">
@@ -2560,9 +2560,11 @@
       renderNavWorks();
       renderHomePreview();
       updateScrollMetrics();
-      initThreeScene();
       if (window.lucide) window.lucide.createIcons();
+      // Route first: if the 3D scene fails (no WebGL on the device, or the CDN script blocked),
+      // /works, /campaigns, /method and /about must still open their own section.
       initRoute();
+      try { initThreeScene(); } catch (err) { if (canvas) canvas.style.display = 'none'; }
     })();
   </script>
 </body>

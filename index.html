@@ -2485,9 +2485,11 @@
       renderNavWorks();
       renderHomePreview();
       updateScrollMetrics();
-      initThreeScene();
       if (window.lucide) window.lucide.createIcons();
+      // Route first: if the 3D scene fails (no WebGL on the device, or the CDN script blocked),
+      // /works, /campaigns, /method and /about must still open their own section.
       initRoute();
+      try { initThreeScene(); } catch (err) { if (canvas) canvas.style.display = 'none'; }
     })();
   </script>
 </body>
