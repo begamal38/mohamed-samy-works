@@ -11,11 +11,16 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow" />
   <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#101010" />
+  <!-- Phone status bar: Android in LIGHT mode keeps the clock and icons BLACK whatever the bar colour,
+       so a near-black theme-color hides them (the clock vanished on #101010). Light mode uses a brand red
+       that both black and white icons read on (~4.6:1 each); dark mode uses the deeper brand red under white icons.
+       Never set a near-black or near-white theme-color for light mode. -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#E61E1E" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#C91212" />
   <meta name="msapplication-TileColor" content="#101010" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Mohamed Samy Works" />
   <link rel="canonical" href="https://www.mohamedsamyworks.com/works/al-narges-new-cairo" />
 
@@ -207,7 +212,11 @@
     #modal-gallery-strip { padding-bottom: calc(0.625rem + env(safe-area-inset-bottom)); }
     #project-modal { padding-top: env(safe-area-inset-top); }
     #main-header { padding-top: env(safe-area-inset-top); }
-    @media (display-mode: standalone) { body { overscroll-behavior-y: none; } }
+    @media (display-mode: standalone) {
+      body { overscroll-behavior-y: none; }
+      /* Installed iPhone app: the status bar is translucent, so paint the brand red behind the clock */
+      body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: #E61E1E; z-index: 9999; pointer-events: none; }
+    }
 
     html {
       scroll-behavior: smooth;
@@ -288,16 +297,6 @@
       transform: translateY(0);
     }
 
-    /* Right Architectural Scroll Rail */
-    .scroll-rail-dot {
-      transition: all 0.3s ease;
-    }
-
-    .scroll-rail-dot.active {
-      background-color: #FF1E1E;
-      transform: scale(1.45);
-      box-shadow: 0 0 12px rgba(255, 30, 30, 0.85);
-    }
 
     /* Red accent underline matching brand rule */
     .red-underline {
@@ -2027,7 +2026,7 @@
         modalWaLinkDrawer.href = waHref;
 
         setModalTab('overview');
-        if (!modal.classList.contains('hidden')) {} else modalReturnPath = location.pathname === '/works/' + proj.id ? '/works' : location.pathname + location.search;
+        if (modal.classList.contains('hidden')) modalReturnPath = location.pathname === '/works/' + proj.id ? '/works' : location.pathname + location.search;
         try { history.replaceState(history.state, '', '/works/' + proj.id); } catch (e) {}
         document.title = projectTitle(proj);
         const _descEl = document.querySelector('meta[name="description"]');
@@ -2358,11 +2357,6 @@
         const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
         targetScrollProgress = Math.min(1, Math.max(0, window.scrollY / docHeight));
 
-        const stageIdx = Math.min(STAGES.length - 1, Math.floor(targetScrollProgress * STAGES.length));
-
-        document.querySelectorAll('.scroll-rail-dot').forEach(dot => {
-          dot.classList.toggle('active', dot.dataset.dot === STAGES[stageIdx].id);
-        });
       }
 
       window.addEventListener('scroll', updateScrollMetrics, { passive: true });
@@ -2498,12 +2492,15 @@
         });
 
         const currentLook = new THREE.Vector3(0, 1.5, 0);
+        const lookTarget = new THREE.Vector3();
         const targetColor = new THREE.Color(0xff1e1e);
         const clock = new THREE.Clock();
 
+        const galleryModalEl = document.getElementById('project-modal');
         function animate() {
           requestAnimationFrame(animate);
-          if (document.hidden) return;
+          // Nothing to draw while the tab is hidden or the full-screen gallery covers the scene
+          if (document.hidden || galleryModalEl && !galleryModalEl.classList.contains('hidden')) return;
           const t = clock.getElapsedTime();
 
           smoothScrollProgress += (targetScrollProgress - smoothScrollProgress) * 0.065;
@@ -2538,7 +2535,7 @@
           const lx = sA.look[0] + (sB.look[0] - sA.look[0]) * ease;
           const ly = sA.look[1] + (sB.look[1] - sA.look[1]) * ease;
           const lz = sA.look[2] + (sB.look[2] - sA.look[2]) * ease;
-          currentLook.lerp(new THREE.Vector3(lx, ly, lz), 0.08);
+          currentLook.lerp(lookTarget.set(lx, ly, lz), 0.08);
           camera.lookAt(currentLook);
 
           renderer.render(scene, camera);
