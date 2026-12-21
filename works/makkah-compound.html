@@ -2125,9 +2125,10 @@
         let vy = v.vy;
         if (Math.hypot(vx, vy) < 0.12) return;
         stopGlide();
-        let last = performance.now();
+        let last = -1;
         const step = (now) => {
-          const dt = Math.min(32, now - last);
+          // rAF time can sit before performance.now(), so start the clock on the first frame and never step backwards
+          const dt = last < 0 ? 16 : Math.max(0, Math.min(32, now - last));
           last = now;
           const decay = Math.pow(0.935, dt / 16.67);
           vx *= decay;
