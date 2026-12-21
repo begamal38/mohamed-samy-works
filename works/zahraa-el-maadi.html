@@ -375,6 +375,79 @@
       .reveal-el { opacity: 1; transform: none; transition: none; }
       #webgl-canvas, #ms-mood, .glass-card { transition: none; }
     }
+    /* ===== Home editorial chapters (Dec 2026) ===== */
+    .ms-gap-top { margin-top: 6rem; }
+    @media (min-width: 1024px) { .ms-gap-top { margin-top: 8.5rem; } }
+    .ms-spreads { display: grid; gap: 4.5rem; }
+    @media (min-width: 1024px) { .ms-spreads { gap: 7rem; } }
+    .ms-spread { display: grid; gap: 1.75rem; align-items: center; color: inherit; text-decoration: none; }
+    @media (min-width: 1024px) {
+      .ms-spread { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3rem; }
+      .ms-spread__media { grid-column: span 7 / span 7; }
+      .ms-spread__body { grid-column: span 5 / span 5; }
+      .ms-spread:nth-child(even) .ms-spread__media { order: 2; }
+    }
+    .ms-spread__media { position: relative; display: block; overflow: hidden; border-radius: 1rem; aspect-ratio: 4 / 3; background: #181818; border: 1px solid rgba(255, 255, 255, 0.08); }
+    @media (min-width: 1024px) { .ms-spread__media { aspect-ratio: 3 / 2; } }
+    .ms-spread__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+    .ms-spread:hover .ms-spread__media img { transform: scale(1.03); }
+    .ms-spread__meta { margin-top: 1rem; font-size: 10px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #a3a3a3; }
+    .ms-spread__title { margin-top: 0.75rem; font-size: clamp(1.75rem, 3.2vw, 2.75rem); font-weight: 300; line-height: 1.1; letter-spacing: -0.01em; color: #fff; transition: color 0.3s ease; }
+    .ms-spread:hover .ms-spread__title { color: #FF1E1E; }
+    .ms-spread__scope { margin-top: 0.75rem; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #FF1E1E; }
+    .ms-spread__desc { margin-top: 1rem; font-size: 0.95rem; font-weight: 300; line-height: 1.7; color: #d4d4d4; max-width: 34rem; }
+    .ms-spread__tags { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .ms-spread__tags span { font-size: 10px; padding: 0.25rem 0.6rem; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 999px; color: #d4d4d4; }
+    .ms-spread__cta { margin-top: 1.75rem; display: inline-flex; align-items: center; gap: 0.6rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #fff; }
+    .ms-spread__cta i, .ms-spread__cta svg { color: #FF1E1E; }
+    /* Index: one hairline row per project */
+    .ms-index-list { border-top: 1px solid rgba(255, 255, 255, 0.12); }
+    .ms-row { display: grid; grid-template-columns: 3.5rem 1fr auto; align-items: center; gap: 1rem; padding: 1.05rem 0.25rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12); color: inherit; text-decoration: none; transition: background-color 0.25s ease; }
+    .ms-row:hover { background: rgba(255, 255, 255, 0.03); }
+    .ms-row__num { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #FF1E1E; }
+    .ms-row__title { font-size: 1rem; font-weight: 400; color: #fff; transition: color 0.25s ease; }
+    .ms-row:hover .ms-row__title { color: #FF1E1E; }
+    .ms-row__sub { margin-top: 0.2rem; font-size: 11px; color: #a3a3a3; }
+    .ms-row__side { display: flex; align-items: center; gap: 1.5rem; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #a3a3a3; }
+    .ms-row__side .ms-row__wide { display: none; }
+    @media (min-width: 768px) {
+      .ms-row { grid-template-columns: 5rem minmax(0, 1.6fr) minmax(0, 1fr) auto; padding: 1.25rem 0.5rem; }
+      .ms-row__title { font-size: 1.25rem; font-weight: 300; }
+      .ms-row__sub { display: none; }
+      .ms-row__side .ms-row__wide { display: inline; }
+    }
+    .ms-row__cat { display: none; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #a3a3a3; }
+    @media (min-width: 768px) { .ms-row__cat { display: block; } }
+    /* Method pillars between hairlines */
+    .ms-pillars { display: grid; grid-template-columns: 1fr; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+    .ms-pillar { padding: 1.75rem 0.25rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    @media (min-width: 768px) { .ms-pillars { grid-template-columns: repeat(2, 1fr); } .ms-pillar { padding: 2rem 1.5rem; } .ms-pillar:nth-child(odd) { border-right: 1px solid rgba(255, 255, 255, 0.12); padding-left: 0.25rem; } }
+    @media (min-width: 1024px) { .ms-pillars { grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid rgba(255, 255, 255, 0.12); } .ms-pillar { border-bottom: 0; border-right: 1px solid rgba(255, 255, 255, 0.12); padding: 2.25rem 1.75rem; } .ms-pillar:first-child { padding-left: 0.25rem; } .ms-pillar:last-child { border-right: 0; } }
+    .ms-pillar__num { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #FF1E1E; }
+    .ms-pillar__title { margin-top: 1rem; font-size: 1.05rem; font-weight: 500; color: #fff; }
+    .ms-pillar__text { margin-top: 0.6rem; font-size: 0.85rem; line-height: 1.7; color: #a3a3a3; }
+    /* Site videos */
+    .ms-camps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+    @media (min-width: 768px) { .ms-camps { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; } }
+    .ms-camp { position: relative; display: block; overflow: hidden; border-radius: 1rem; aspect-ratio: 4 / 5; background: #181818; border: 1px solid rgba(255, 255, 255, 0.08); color: inherit; text-decoration: none; }
+    .ms-camp img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; }
+    .ms-camp:hover img { transform: scale(1.04); }
+    .ms-camp__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.1) 55%, transparent); }
+    .ms-camp__text { position: absolute; left: 0.9rem; right: 0.9rem; bottom: 0.9rem; }
+    .ms-camp__tag { font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #FF1E1E; }
+    .ms-camp__title { margin-top: 0.25rem; font-size: 0.95rem; font-weight: 600; color: #fff; line-height: 1.3; }
+    .ms-camp__date { margin-top: 0.2rem; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #a3a3a3; }
+    .ms-camp__play { position: absolute; top: 0.75rem; right: 0.75rem; width: 2.25rem; height: 2.25rem; border-radius: 999px; background: rgba(0, 0, 0, 0.7); border: 1px solid rgba(255, 255, 255, 0.2); display: flex; align-items: center; justify-content: center; color: #fff; }
+    /* Studio + inquiry */
+    .ms-studio { display: grid; gap: 2rem; align-items: center; }
+    @media (min-width: 1024px) { .ms-studio { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3.5rem; } .ms-studio__photo { grid-column: span 6 / span 6; } .ms-studio__body { grid-column: span 6 / span 6; } }
+    .ms-studio__photo { position: relative; display: block; overflow: hidden; border-radius: 1rem; aspect-ratio: 16 / 10; border: 1px solid rgba(255, 255, 255, 0.08); }
+    .ms-regions { margin-top: 1.75rem; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255, 255, 255, 0.12); border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .ms-regions > div { padding: 1rem 0.25rem; }
+    .ms-regions > div + div { border-left: 1px solid rgba(255, 255, 255, 0.12); padding-left: 1rem; }
+    .ms-regions__n { font-size: 1.75rem; font-weight: 200; color: #fff; line-height: 1; }
+    .ms-regions__l { margin-top: 0.4rem; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #a3a3a3; }
+    @media (prefers-reduced-motion: reduce) { .ms-spread__media img, .ms-camp img { transition: none; } }
   </style>
   <script type="application/ld+json">
     {
@@ -616,56 +689,116 @@
       </div>
     </section>
 
-    <!-- HOME: short preview that opens the sub-pages -->
+    <!-- HOME: editorial chapters built only from the site's own projects, method, videos and studio content -->
     <section id="explore" data-view="home" class="hidden pb-24 sm:pb-32 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-7xl mx-auto space-y-14">
-        <div>
-          <div class="ms-chapter flex items-end justify-between gap-4 mb-6">
-            <div>
-              <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-2">Latest Executed Works</div>
-              <h2 class="text-2xl sm:text-4xl font-extralight tracking-tight text-white">Newest <span class="font-semibold">Handovers</span></h2>
+      <div class="max-w-7xl mx-auto">
+
+        <!-- Chapter 1: selected projects as full spreads -->
+        <div class="ms-chapter flex items-end justify-between gap-4 mb-10 sm:mb-14">
+          <div>
+            <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-2">Selected Works</div>
+            <h2 class="text-2xl sm:text-4xl font-extralight tracking-tight text-white">Executed <span class="font-semibold">Spaces</span></h2>
+          </div>
+          <a href="/works" class="hidden sm:inline-flex items-center gap-2 px-5 py-3 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.14em] uppercase hover:border-crimson/70 transition-all">
+            <span>All 12 Projects</span><i data-lucide="arrow-right" class="w-3.5 h-3.5 text-crimson"></i>
+          </a>
+        </div>
+        <div id="home-spreads" class="ms-spreads"></div>
+
+        <!-- Chapter 2: the full index of 12 projects -->
+        <div class="ms-chapter ms-gap-top flex items-end justify-between gap-4 mb-6">
+          <div>
+            <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-2">All 12 Projects</div>
+            <h2 class="text-2xl sm:text-4xl font-extralight tracking-tight text-white">Project <span class="font-semibold">Index</span></h2>
+          </div>
+        </div>
+        <div id="home-index" class="ms-index-list"></div>
+
+        <!-- Chapter 3: the method, in the site's own four pillars -->
+        <div class="ms-chapter ms-gap-top flex items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-2">Core-to-Key</div>
+            <h2 class="text-2xl sm:text-4xl font-extralight tracking-tight text-white">The Finishing <span class="font-semibold">Method</span></h2>
+          </div>
+          <a href="/method" class="hidden sm:inline-flex items-center gap-2 px-5 py-3 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.14em] uppercase hover:border-crimson/70 transition-all">
+            <span>Read the method</span><i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-crimson"></i>
+          </a>
+        </div>
+        <div class="ms-pillars">
+          <div class="ms-pillar">
+            <div class="ms-pillar__num">01</div>
+            <h3 class="ms-pillar__title">Foundation &amp; Plastering First</h3>
+            <p class="ms-pillar__text">Plumbing, electrical conduits, waterproofing, and plumb plastering form the structural backbone before any finish goes on.</p>
+          </div>
+          <div class="ms-pillar">
+            <div class="ms-pillar__num">02</div>
+            <h3 class="ms-pillar__title">On-Site Civil Supervision</h3>
+            <p class="ms-pillar__text">Having a dedicated civil engineer on site is never a luxury — it prevents costly trade errors, misalignment, and wasted material.</p>
+          </div>
+          <div class="ms-pillar">
+            <div class="ms-pillar__num">03</div>
+            <h3 class="ms-pillar__title">Refined Material Craft</h3>
+            <p class="ms-pillar__text">Large-format Mega Slab porcelain, Emperador marble stairs, custom walnut &amp; fluted paneling, and seamless flush joinery.</p>
+          </div>
+          <div class="ms-pillar">
+            <div class="ms-pillar__num">04</div>
+            <h3 class="ms-pillar__title">Layered Lighting &amp; Handover</h3>
+            <p class="ms-pillar__text">Magnetic tracks, warm indirect gypsum coves, and step LED profiles — delivered to millimetre accuracy on handover.</p>
+          </div>
+        </div>
+        <a href="/method" class="sm:hidden mt-5 flex items-center justify-center gap-2 px-5 py-3.5 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.14em] uppercase">
+          <span>Read the method</span><i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-crimson"></i>
+        </a>
+
+        <!-- Chapter 4: latest site videos -->
+        <div class="ms-chapter ms-gap-top flex items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-2">Site Videos</div>
+            <h2 class="text-2xl sm:text-4xl font-extralight tracking-tight text-white">Campaigns <span class="font-semibold">&amp; Tips</span></h2>
+          </div>
+          <a href="/campaigns" class="hidden sm:inline-flex items-center gap-2 px-5 py-3 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.14em] uppercase hover:border-crimson/70 transition-all">
+            <span id="home-camp-count">All Videos</span><i data-lucide="arrow-right" class="w-3.5 h-3.5 text-crimson"></i>
+          </a>
+        </div>
+        <div id="home-camps" class="ms-camps"></div>
+        <a href="/campaigns" class="sm:hidden mt-5 flex items-center justify-center gap-2 px-5 py-3.5 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.14em] uppercase">
+          <span>All Videos</span><i data-lucide="arrow-right" class="w-3.5 h-3.5 text-crimson"></i>
+        </a>
+
+        <!-- Chapter 5: the studio and the direct inquiry -->
+        <div class="ms-chapter ms-gap-top ms-studio">
+          <a href="/about" class="ms-studio__photo group" aria-label="About &amp; Contact">
+            <img src="/assets/v2/sm/samy_home_hero.webp" srcset="/assets/v2/sm/samy_home_hero.webp 800w, /assets/v2/samy_home_hero.webp 1600w" sizes="(min-width: 1024px) 50vw, 100vw" width="1600" height="900" alt="Mohamed Samy Works — On-Site Civil Engineering and Interior Finishing Team" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-4 right-4">
+              <div class="text-[10px] uppercase tracking-[0.22em] text-crimson font-semibold">On-Site Civil Execution</div>
+              <div class="text-sm font-medium text-white">Eng. Mohamed Samy &amp; Site Team</div>
             </div>
-            <a href="/works" class="hidden sm:inline-flex items-center gap-2 px-5 py-3 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.14em] uppercase hover:border-crimson/70 transition-all">
-              <span>All 12 Projects</span><i data-lucide="arrow-right" class="w-3.5 h-3.5 text-crimson"></i>
+          </a>
+          <div class="ms-studio__body">
+            <div class="text-[11px] font-semibold tracking-[0.24em] uppercase text-crimson mb-2">Direct Project Inquiry</div>
+            <h2 class="text-2xl sm:text-4xl font-light text-white leading-tight">Planning a Space in <span class="font-semibold">Beni Suef, Zayed, or Cairo?</span></h2>
+            <p class="text-sm text-neutral-300 leading-relaxed mt-4">Message the team directly on WhatsApp with your project type, city, and current unit stage (raw brick, semi-finished, or commercial fit-out) for an engineering consultation.</p>
+            <div class="ms-regions">
+              <div><div class="ms-regions__n">6</div><div class="ms-regions__l">Beni Suef</div></div>
+              <div><div class="ms-regions__n">1</div><div class="ms-regions__l">Sheikh Zayed</div></div>
+              <div><div class="ms-regions__n">4</div><div class="ms-regions__l">Cairo</div></div>
+            </div>
+            <div class="flex flex-wrap items-center gap-3 mt-6">
+              <a href="https://wa.me/201159308831?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B4%D8%BA%D9%84%D9%83%D9%85%20%D8%B9%D9%84%D9%89%20%D9%85%D9%88%D9%82%D8%B9%20Mohamed%20Samy%20Works%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8.%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9%20%28%D8%B4%D9%82%D8%A9%20%2F%20%D9%81%D9%8A%D9%84%D8%A7%20%2F%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%29%3A%20%0A%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%3A%20%0A%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A%D8%A9%20%28%D8%B7%D9%88%D8%A8%20%D8%A3%D8%AD%D9%85%D8%B1%20%2F%20%D9%86%D8%B5%20%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8%20%2F%20%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF%29%3A%20" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-crimson text-white text-xs font-bold tracking-[0.16em] uppercase hover:bg-white hover:text-black transition-all duration-300 shadow-lg">
+                <i data-lucide="message-circle" class="w-4 h-4"></i><span>Consult on WhatsApp</span>
+              </a>
+              <a href="/about" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full glass-panel text-white text-xs font-semibold tracking-[0.16em] uppercase hover:border-crimson/70 transition-all duration-300">
+                <span>About &amp; Contact</span><i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-crimson"></i>
+              </a>
+            </div>
+            <a href="https://www.algomhoriaalyoum.com/2024/11/blog-post_28.html" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-1.5 text-xs text-neutral-400 hover:text-white transition-colors">
+              <i data-lucide="newspaper" class="w-3.5 h-3.5 text-crimson"></i>
+              <span>Featured in <strong class="text-neutral-200 font-medium">Al Gomhoria Al Youm</strong> · November 2024</span>
             </a>
           </div>
-          <div id="home-latest" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
-          <a href="/works" class="sm:hidden mt-4 flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white text-black text-xs font-bold tracking-[0.16em] uppercase">
-            <span>All 12 Projects</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-          </a>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <a href="/campaigns" class="explore-tile group relative rounded-3xl overflow-hidden glass-card min-h-[15rem] flex items-end p-6">
-            <img id="explore-camp-img" src="" alt="" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-45 group-hover:opacity-60 group-hover:scale-105 transition-all duration-500" />
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
-            <div class="relative space-y-2">
-              <div class="text-[11px] font-semibold uppercase tracking-[0.22em] text-crimson">Site Videos</div>
-              <div class="text-xl font-semibold text-white">Campaigns &amp; Tips</div>
-              <p id="explore-camp-text" class="text-xs text-neutral-300 leading-relaxed">Real videos from the Facebook page: site advice, reveals and handovers.</p>
-              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-white pt-1">Watch <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-crimson"></i></span>
-            </div>
-          </a>
-          <a href="/method" class="explore-tile group relative rounded-3xl overflow-hidden glass-panel min-h-[15rem] flex items-end p-6 border-crimson/20">
-            <div class="absolute top-0 left-0 w-1.5 h-full bg-crimson"></div>
-            <div class="relative space-y-2">
-              <div class="text-[11px] font-semibold uppercase tracking-[0.22em] text-crimson">Core-to-Key</div>
-              <div class="text-xl font-semibold text-white">The Finishing Method</div>
-              <p class="text-xs text-neutral-300 leading-relaxed">Foundation &amp; plastering first, on-site civil supervision, refined material craft, millimetre handover.</p>
-              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-white pt-1">Read the method <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-crimson"></i></span>
-            </div>
-          </a>
-          <a href="/about" class="explore-tile group relative rounded-3xl overflow-hidden glass-card min-h-[15rem] flex items-end p-6">
-            <img src="/assets/v2/sm/samy_home_hero.webp" alt="" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-55 group-hover:scale-105 transition-all duration-500" />
-            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
-            <div class="relative space-y-2">
-              <div class="text-[11px] font-semibold uppercase tracking-[0.22em] text-crimson">The Studio</div>
-              <div class="text-xl font-semibold text-white">About &amp; Contact</div>
-              <p class="text-xs text-neutral-300 leading-relaxed">Eng. Mohamed Samy, how we work step by step, press coverage and a direct WhatsApp consultation.</p>
-              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-white pt-1">Meet the studio <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-crimson"></i></span>
-            </div>
-          </a>
-        </div>
       </div>
     </section>
 
@@ -2395,27 +2528,51 @@
           PROJECTS.map(p => `<a href="/works/${p.id}" class="block py-1.5 text-sm text-neutral-200 hover:text-white">${p.title} <span class="text-[10px] text-neutral-500">· ${p.city} · ${p.year}</span></a>`).join('');
       }
 
+      // Home chapters: everything comes from PROJECTS and CAMPAIGNS, so the home page stays in step with the data
+      const HOME_FEATURED = ['one-kattameya-cairo', 'buno-cafe', 'pyramids-heights', 'east-nile-first'];
       function renderHomePreview() {
-        const wrap = document.getElementById('home-latest');
-        if (wrap) wrap.innerHTML = PROJECTS.slice(0, 3).map(p => `
-          <a href="/works/${p.id}" class="glass-card rounded-2xl overflow-hidden group block ms-reveal" data-category="${p.category}">
-            <div class="relative aspect-[4/3] overflow-hidden bg-charcoal">
-              <span class="ms-veil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-              <img src="${sm(p.image)}" alt="${p.title} — ${p.category} project in ${p.city} by Mohamed Samy Works" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent"></div>
-              <span class="absolute top-3 left-3 text-[10px] font-semibold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-black/80 border border-white/15 text-white">${p.gallery.length} Photos</span>
-              <div class="absolute bottom-3 left-4 right-4">
-                <div class="text-[10px] uppercase tracking-[0.18em] text-crimson font-semibold">${p.category} · ${p.city} · ${p.year}</div>
-                <div class="text-base font-semibold text-white mt-0.5">${p.title}</div>
-              </div>
-            </div>
+        const spreads = document.getElementById('home-spreads');
+        if (spreads) {
+          spreads.innerHTML = HOME_FEATURED.map(id => PROJECTS.find(p => p.id === id)).filter(Boolean).map(p => `
+            <a href="/works/${p.id}" class="ms-spread ms-reveal" data-category="${p.category}">
+              <span class="ms-spread__media">
+                <span class="ms-veil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                <img src="${sm(p.image)}" srcset="${sm(p.image)} 800w, ${p.image} 1600w" sizes="(min-width: 1024px) 58vw, 100vw" alt="${p.title} — ${p.category} project in ${p.city} by Mohamed Samy Works" loading="lazy" decoding="async" />
+              </span>
+              <span class="ms-spread__body">
+                <span class="ms-index" aria-label="Project ${p.num} of ${PROJECT_TOTAL}">${p.num} / ${PROJECT_TOTAL}</span>
+                <span class="ms-spread__meta block">${p.category} · ${p.city} · ${p.year}</span>
+                <span class="ms-spread__title block">${p.title}</span>
+                <span class="ms-spread__scope block">${p.scope}</span>
+                <span class="ms-spread__desc block">${p.shortDesc}</span>
+                <span class="ms-spread__tags">${(p.highlights || []).map(h => `<span>${h}</span>`).join('')}</span>
+                <span class="ms-spread__cta">View Project · ${p.gallery.length} Photos <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></span>
+              </span>
+            </a>`).join('');
+          watchCards(spreads);
+        }
+        const index = document.getElementById('home-index');
+        if (index) index.innerHTML = PROJECTS.map(p => `
+          <a href="/works/${p.id}" class="ms-row">
+            <span class="ms-row__num">${p.num}</span>
+            <span><span class="ms-row__title block">${p.title}</span><span class="ms-row__sub block">${p.category} · ${p.city} · ${p.year}</span></span>
+            <span class="ms-row__cat">${p.category} · ${p.city}</span>
+            <span class="ms-row__side"><span class="ms-row__wide">${p.year}</span><span class="ms-row__wide">${p.gallery.length} Photos</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-crimson"></i></span>
           </a>`).join('');
-        watchCards(wrap);
-        const c = CAMPAIGNS[0];
-        const img = document.getElementById('explore-camp-img');
-        if (c && img) img.src = c.thumb;
-        const txt = document.getElementById('explore-camp-text');
-        if (txt) txt.textContent = `${CAMPAIGNS.length} real videos from the Facebook page: site advice, project reveals and raw-to-turnkey handovers.`;
+        const camps = document.getElementById('home-camps');
+        if (camps) camps.innerHTML = CAMPAIGNS.slice(0, 4).map(c => `
+          <a href="/campaigns" class="ms-camp">
+            <img src="${c.thumb}" alt="${c.title} — Mohamed Samy Works site video" loading="lazy" decoding="async" />
+            <span class="ms-camp__shade"></span>
+            <span class="ms-camp__play" aria-hidden="true"><i data-lucide="play" class="w-3.5 h-3.5"></i></span>
+            <span class="ms-camp__text">
+              <span class="ms-camp__tag block">${c.tag}</span>
+              <span class="ms-camp__title block">${c.title}</span>
+              <span class="ms-camp__date block">${c.date}</span>
+            </span>
+          </a>`).join('');
+        const campCount = document.getElementById('home-camp-count');
+        if (campCount) campCount.textContent = `All ${CAMPAIGNS.length} Videos`;
       }
 
       function initRoute() {
