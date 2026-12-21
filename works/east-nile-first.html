@@ -30,7 +30,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="preload" as="image" href="/assets/v2/sm/after8_real_1.webp" imagesrcset="/assets/v2/sm/after8_real_1.webp 800w, /assets/v2/after8_real_1.webp 1600w" imagesizes="(min-width: 1024px) 40vw, 100vw" fetchpriority="high" />
+  <link rel="preload" as="image" href="/assets/v2/sm/after8_real_1.webp" imagesrcset="/assets/v2/sm/after8_real_1.webp 800w, /assets/v2/md/after8_real_1.webp 1200w, /assets/v2/after8_real_1.webp 1600w" imagesizes="(min-width: 1024px) 40vw, calc(100vw - 52px)" fetchpriority="high" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -60,8 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/v2/site.679fedd0.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 
   <!-- Structured Data (Verified Facts Only) -->
   <script type="application/ld+json">
@@ -337,6 +336,45 @@
     .mobile-dd summary{list-style:none;cursor:pointer}
     .mobile-dd summary::-webkit-details-marker{display:none}
     .mobile-dd[open] .mobile-dd-chev{transform:rotate(180deg)}
+    /* ===== Editorial motion layer (Dec 2026) ===== */
+    /* Header: solid, no blur (a blurred fixed bar repaints on every scroll frame on phones) */
+    .ms-header { background: rgba(16, 16, 16, 0.96); }
+    /* 3D canvas fades in once three.js has loaded after the page */
+    #webgl-canvas { opacity: 0; transition: opacity 0.9s ease; }
+    #webgl-canvas.is-ready { opacity: 1; }
+    /* Chapter mood: a quiet tint between the 3D scene and the content, only within the dark palette */
+    #ms-mood { position: fixed; inset: 0; z-index: 1; pointer-events: none; background-color: #000; opacity: 0; transition: opacity 0.9s ease, background-color 0.9s ease; }
+    /* 1px drafting lines: project index and chapter openings */
+    .ms-index { display: flex; align-items: center; gap: 0.75rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.2em; line-height: 1; color: #FF1E1E; }
+    .ms-index::after { content: ""; flex: 1; height: 1px; background: rgba(255, 255, 255, 0.12); }
+    .ms-chapter { border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 1.5rem; }
+    /* Curtain reveal over project covers: transform only (composited), never clip-path, never on the hero */
+    .ms-veil { display: none; }
+    .ms-motion .ms-veil { display: grid; position: absolute; inset: 0; z-index: 3; pointer-events: none; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); }
+    .ms-veil i { display: block; background: #101010; transform-origin: 50% 0; transform: scaleY(1.02); transition: transform 0.65s cubic-bezier(0.77, 0, 0.18, 1); }
+    .ms-veil i:nth-child(2), .ms-veil i:nth-child(4) { transition-delay: 0.07s; }
+    .ms-veil i:nth-child(3), .ms-veil i:nth-child(5) { transition-delay: 0.14s; }
+    .ms-veil i:nth-child(6) { transition-delay: 0.21s; }
+    .is-revealed .ms-veil i { transform: scaleY(0); }
+    @media (max-width: 1023px) {
+      .ms-motion .ms-veil { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+      .ms-veil i:not(:first-child) { display: none; }
+      .ms-veil i { transform-origin: 100% 50%; transform: scaleX(1.02); transition-duration: 0.8s; }
+      .is-revealed .ms-veil i { transform: scaleX(0); }
+    }
+    /* Phones: no backdrop blur on scrolling panels (each blurred card repaints while scrolling) */
+    @media (max-width: 767px) {
+      .glass-panel, .glass-card, #mobile-menu, footer { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+      .glass-panel { background: rgba(18, 18, 18, 0.93); }
+      .glass-card { background: rgba(20, 20, 20, 0.95); }
+      footer { background: rgba(0, 0, 0, 0.94); }
+    }
+    /* Reduced motion: everything visible at once, nothing slides */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal-el { opacity: 1; transform: none; transition: none; }
+      #webgl-canvas, #ms-mood, .glass-card { transition: none; }
+    }
   </style>
   <script type="application/ld+json">
     {
@@ -423,10 +461,11 @@
 
   <!-- Fixed 3D WebGL Scene -->
   <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div id="ms-mood" aria-hidden="true"></div>
   <div class="arch-grid-overlay" aria-hidden="true"></div>
 
   <!-- Fixed Navigation Header -->
-  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-obsidian/85 backdrop-blur-md border-b border-white/10">
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 ms-header border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <!-- Official Mohamed Samy Works Brand Mark -->
       <a href="/" class="flex items-center group focus:outline-none" aria-label="Mohamed Samy Works Home">
@@ -565,7 +604,7 @@
         <div class="lg:col-span-5">
           <button type="button" id="hero-featured-btn" class="w-full text-left glass-card rounded-2xl overflow-hidden p-2.5 shadow-2xl group cursor-pointer focus:outline-none focus:ring-2 focus:ring-crimson">
             <div class="relative rounded-xl overflow-hidden aspect-[16/10] lg:aspect-[4/3]">
-              <img src="/assets/v2/sm/after8_real_1.webp" srcset="/assets/v2/sm/after8_real_1.webp 800w, /assets/v2/after8_real_1.webp 1600w" sizes="(min-width: 1024px) 40vw, 100vw" width="1600" height="1066"
+              <img src="/assets/v2/sm/after8_real_1.webp" srcset="/assets/v2/sm/after8_real_1.webp 800w, /assets/v2/md/after8_real_1.webp 1200w, /assets/v2/after8_real_1.webp 1600w" sizes="(min-width: 1024px) 40vw, calc(100vw - 52px)" width="1600" height="1066"
                    alt="After 8 Cafe — Executed Commercial Interior Architecture by Mohamed Samy Works in Beni Suef"
                    fetchpriority="high" decoding="async"
                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
@@ -594,7 +633,7 @@
     <section id="explore" data-view="home" class="hidden pb-24 sm:pb-32 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto space-y-14">
         <div>
-          <div class="flex items-end justify-between gap-4 mb-6">
+          <div class="ms-chapter flex items-end justify-between gap-4 mb-6">
             <div>
               <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-2">Latest Executed Works</div>
               <h2 class="text-2xl sm:text-4xl font-extralight tracking-tight text-white">Newest <span class="font-semibold">Handovers</span></h2>
@@ -726,7 +765,7 @@
     <!-- SECTION 3: WORKS PORTFOLIO (ALL 12 REAL PROJECTS FROM MOHAMEDSAMYWORKS.COM) -->
     <section id="works" data-view="works" class="py-24 sm:py-32 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-el">
+        <div class="ms-chapter flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-el">
           <div class="max-w-2xl">
             <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-3">
               Executed Portfolio · Real Site Photography
@@ -768,7 +807,7 @@
     <!-- SECTION 4: CAMPAIGNS -->
     <section id="campaigns" data-view="campaigns" class="hidden py-24 sm:py-32 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal-el">
+        <div class="ms-chapter flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal-el">
           <div class="max-w-3xl">
             <div class="text-xs font-semibold tracking-[0.28em] uppercase text-crimson mb-3">
               Visual Storytelling &amp; Site Reels
@@ -1178,7 +1217,7 @@
   </div>
 
   <script>
-    (function () {
+    document.addEventListener('DOMContentLoaded', function () {
       'use strict';
 
       // ==========================================
@@ -1643,6 +1682,59 @@
       let activeModalProject = null;
       let activeSceneAccentHex = 0xff1e1e;
       let currentView = 'home';
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const PROJECT_TOTAL = String(PROJECTS.length).padStart(2, '0');
+
+      // Curtain reveal: once per card, then the veil is removed from the page
+      const veilObserver = (!reduceMotion && 'IntersectionObserver' in window) ? new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          el.classList.add('is-revealed');
+          veilObserver.unobserve(el);
+          const veil = el.querySelector('.ms-veil');
+          if (veil) setTimeout(() => veil.remove(), 1200);
+        });
+      }, { threshold: 0.18 }) : null;
+      if (veilObserver) document.documentElement.classList.add('ms-motion');
+
+      // Chapter mood: commercial venues sink to deep obsidian, residential homes lift to warm charcoal
+      const moodEl = document.getElementById('ms-mood');
+      const MOODS = { Commercial: ['#000000', 0.42], Residential: ['#1E1E1E', 0.5] };
+      const moodActive = new Map();
+      let moodSeq = 0;
+      function applyMood() {
+        if (!moodEl) return;
+        let pick = null, best = -1;
+        moodActive.forEach((seq, el) => { if (seq > best) { best = seq; pick = el; } });
+        const m = pick && MOODS[pick.dataset.category];
+        if (!m) { moodEl.style.opacity = '0'; return; }
+        moodEl.style.backgroundColor = m[0];
+        moodEl.style.opacity = String(m[1]);
+      }
+      const moodObserver = ('IntersectionObserver' in window) ? new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) moodActive.set(entry.target, ++moodSeq);
+          else moodActive.delete(entry.target);
+        });
+        applyMood();
+      }, { rootMargin: '-40% 0px -40% 0px', threshold: 0 }) : null;
+      function watchCards(root) {
+        if (!root) return;
+        root.querySelectorAll('.ms-reveal').forEach(el => {
+          if (veilObserver) veilObserver.observe(el);
+          if (moodObserver) moodObserver.observe(el);
+        });
+      }
+      function releaseCards(root) {
+        if (!root) return;
+        root.querySelectorAll('.ms-reveal').forEach(el => {
+          if (veilObserver) veilObserver.unobserve(el);
+          if (moodObserver) moodObserver.unobserve(el);
+          moodActive.delete(el);
+        });
+        applyMood();
+      }
 
       // Light 800px copies for cards & thumbnails; full-size files load only in the zoom stage
       const sm = (src) => src.replace('/assets/v2/', '/assets/v2/sm/');
@@ -1667,6 +1759,7 @@
       }
 
       function renderProjects() {
+        releaseCards(projectsGrid);
         const filtered = PROJECTS.filter(p => {
           const catOk = activeCategory === 'all' || p.category === activeCategory;
           const cityOk = activeCity === 'all' || p.city === activeCity;
@@ -1700,12 +1793,12 @@
         }
 
         projectsGrid.innerHTML = filtered.map(proj => `
-          <article class="glass-card rounded-2xl overflow-hidden flex flex-col cursor-pointer group" data-project-id="${proj.id}" data-accent="${proj.accent}" tabindex="0" role="button" aria-label="Open ${proj.title} gallery">
+          <article class="glass-card rounded-2xl overflow-hidden flex flex-col cursor-pointer group ms-reveal" data-project-id="${proj.id}" data-category="${proj.category}" data-accent="${proj.accent}" tabindex="0" role="button" aria-label="Open ${proj.title} gallery">
             <div class="relative aspect-[4/3] w-full overflow-hidden bg-charcoal">
+              <span class="ms-veil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
               ${proj.image
                 ? `<img src="${sm(proj.image)}" alt="${proj.title} — ${proj.category} Interior Design in ${proj.city} by Mohamed Samy Works" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-                   <span class="absolute top-3 right-3 text-xs font-mono px-2.5 py-0.5 rounded bg-black/80 border border-white/15 text-crimson font-bold">${proj.num}</span>
                    ${proj.gallery && proj.gallery.length > 1 ? `<span class="absolute top-3 left-3 text-[10px] font-semibold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-black/80 border border-white/15 text-white">${proj.gallery.length} Photos</span>` : ''}`
                 : renderArchitecturalPlaceholder(proj)
               }
@@ -1720,6 +1813,7 @@
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
               <div class="space-y-2.5">
+                <div class="ms-index" aria-label="Project ${proj.num} of ${PROJECT_TOTAL}">${proj.num} / ${PROJECT_TOTAL}</div>
                 <div class="text-[10px] uppercase tracking-[0.18em] text-crimson font-semibold">${proj.scope}</div>
                 <h3 class="text-lg font-semibold text-white group-hover:text-crimson transition-colors">${proj.title}</h3>
                 <p class="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed">${proj.shortDesc}</p>
@@ -1739,6 +1833,7 @@
 
         if (window.lucide) window.lucide.createIcons();
         attachCardInteractions();
+        watchCards(projectsGrid);
       }
 
       function renderCampaigns() {
@@ -2123,6 +2218,7 @@
           });
 
           card.addEventListener('mousemove', (e) => {
+            if (reduceMotion) return;
             const rect = card.getBoundingClientRect();
             const x = (e.clientX - rect.left) / rect.width - 0.5;
             const y = (e.clientY - rect.top) / rect.height - 0.5;
@@ -2328,8 +2424,9 @@
       function renderHomePreview() {
         const wrap = document.getElementById('home-latest');
         if (wrap) wrap.innerHTML = PROJECTS.slice(0, 3).map(p => `
-          <a href="/works/${p.id}" class="glass-card rounded-2xl overflow-hidden group block">
+          <a href="/works/${p.id}" class="glass-card rounded-2xl overflow-hidden group block ms-reveal" data-category="${p.category}">
             <div class="relative aspect-[4/3] overflow-hidden bg-charcoal">
+              <span class="ms-veil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
               <img src="${sm(p.image)}" alt="${p.title} — ${p.category} project in ${p.city} by Mohamed Samy Works" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent"></div>
               <span class="absolute top-3 left-3 text-[10px] font-semibold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-black/80 border border-white/15 text-white">${p.gallery.length} Photos</span>
@@ -2339,6 +2436,7 @@
               </div>
             </div>
           </a>`).join('');
+        watchCards(wrap);
         const c = CAMPAIGNS[0];
         const img = document.getElementById('explore-camp-img');
         if (c && img) img.src = c.thumb;
@@ -2531,11 +2629,26 @@
         const clock = new THREE.Clock();
 
         const galleryModalEl = document.getElementById('project-modal');
+        // Full frame rate only while the visitor scrolls or moves; when the page sits still the scene drops
+        // to every 2nd frame (desktop) or every 3rd frame (phones). Reduced motion: no drift, no redraw when still.
+        let lastActive = performance.now();
+        let frameTick = 0;
+        const markActive = () => { lastActive = performance.now(); };
+        window.addEventListener('scroll', markActive, { passive: true });
+        window.addEventListener('mousemove', markActive, { passive: true });
+        window.addEventListener('touchmove', markActive, { passive: true });
+        window.addEventListener('resize', markActive, { passive: true });
         function animate() {
           requestAnimationFrame(animate);
           // Nothing to draw while the tab is hidden or the full-screen gallery covers the scene
           if (document.hidden || galleryModalEl && !galleryModalEl.classList.contains('hidden')) return;
-          const t = clock.getElapsedTime();
+          const idle = performance.now() - lastActive > 1400;
+          if (idle) {
+            if (reduceMotion) return;
+            frameTick++;
+            if (frameTick % (isMobile ? 3 : 2) !== 0) return;
+          }
+          const t = reduceMotion ? 0 : clock.getElapsedTime();
 
           smoothScrollProgress += (targetScrollProgress - smoothScrollProgress) * 0.065;
 
@@ -2558,8 +2671,9 @@
           const sA = STAGES[idx];
           const sB = STAGES[idx + 1];
 
-          const tx = sA.cam[0] + (sB.cam[0] - sA.cam[0]) * ease + mouseNDC.x * 0.9;
-          const ty = sA.cam[1] + (sB.cam[1] - sA.cam[1]) * ease + mouseNDC.y * 0.5;
+          const mf = reduceMotion ? 0 : 1;
+          const tx = sA.cam[0] + (sB.cam[0] - sA.cam[0]) * ease + mouseNDC.x * 0.9 * mf;
+          const ty = sA.cam[1] + (sB.cam[1] - sA.cam[1]) * ease + mouseNDC.y * 0.5 * mf;
           const tz = sA.cam[2] + (sB.cam[2] - sA.cam[2]) * ease;
 
           camera.position.x += (tx - camera.position.x) * 0.08;
@@ -2575,7 +2689,9 @@
           renderer.render(scene, camera);
         }
 
+        markActive();
         animate();
+        canvas.classList.add('is-ready');
       }
 
       // Boot
@@ -2588,8 +2704,26 @@
       // Route first: if the 3D scene fails (no WebGL on the device, or the CDN script blocked),
       // /works, /campaigns, /method and /about must still open their own section.
       initRoute();
-      try { initThreeScene(); } catch (err) { if (canvas) canvas.style.display = 'none'; }
-    })();
+      // three.js loads only after the page (and the hero photo) has finished, so it never competes with the first screen
+      function startThree() {
+        try { initThreeScene(); } catch (err) { if (canvas) canvas.style.display = 'none'; }
+      }
+      function loadThree() {
+        if (window.THREE) { startThree(); return; }
+        const s = document.createElement('script');
+        s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+        s.async = true;
+        s.onload = startThree;
+        s.onerror = () => { if (canvas) canvas.style.display = 'none'; };
+        document.head.appendChild(s);
+      }
+      function scheduleThree() {
+        if ('requestIdleCallback' in window) requestIdleCallback(loadThree, { timeout: 1500 });
+        else setTimeout(loadThree, 200);
+      }
+      if (document.readyState === 'complete') scheduleThree();
+      else window.addEventListener('load', scheduleThree, { once: true });
+    });
   </script>
 </body>
 </html>
