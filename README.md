@@ -11,6 +11,10 @@ Static production website for **Mohamed Samy Works** (`https://www.mohamedsamywo
 - `_headers` — caching, HSTS, security headers, `noindex` on `*.pages.dev`.
 - `_redirects` — 301 redirects for legacy/alias paths (`/contact`, `/vision`, `/projects`, `/works/al-narges-zayed`); real routes are static `.html` files and anything else returns `404.html`.
 
+- `sw.js` — offline copy for the installed app. Pages are always network first; the saved copy (index.html, CSS, scripts, fonts, project covers) opens only without a connection. `tools/build-pages.mjs` stamps its file list and version, so always run it after an edit. Never delete `/sw.js`: installed phones check it.
+- `manifest.webmanifest` — installed app; its pictures are in `assets/v2/app/` (new file names when replaced).
+- Fonts, icons and three.js are served from `/assets/`, not from outside CDNs.
+
 ## After editing PROJECTS/CAMPAIGNS or any page text
 Run:
 ```
@@ -25,6 +29,13 @@ This regenerates `works.html`, `campaigns.html`, `method.html`, `about.html`, `w
 npx tailwindcss@3.4.17 -c tailwind.config.js -i in.css -o assets/v2/site.<newhash>.css --minify
 ```
 (config: content `index.html` + `404.html`, colors obsidian/charcoal/surface/crimson/crimson-dark, font Inter). Use a new file name each time, because `/assets/*` is cached for a year, and update the `<link>` in `index.html` and `404.html`.
+
+## Icons
+Only the Lucide icons listed in `tools/icons.js` are shipped; `build-pages.mjs` stops if a page uses one that is missing. After adding one there, with `lucide@0.460.0` and `esbuild` installed outside this repo:
+```
+esbuild tools/icons.js --bundle --minify --format=iife --target=es2019 --legal-comments=eof --outfile=assets/v2/icons.<newhash>.js
+```
+Then point `index.html` at the new name and delete the old file.
 
 ## Adding a project
 Add an entry at the top of `PROJECTS` (newest first), put photos in `assets/v2/` and `assets/v2/sm/`, then update the counts (hero stats, nav, filters, regions card, JSON-LD `ItemList`, `sitemap.xml`).

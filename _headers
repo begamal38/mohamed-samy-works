@@ -38,5 +38,9 @@ https://:version.:project.pages.dev/*
 /manifest.webmanifest
   Cache-Control: public, max-age=86400
 
+# The offline worker must be checked on every visit, never held by a browser or the edge
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
 /index.html
   Cache-Control: public, max-age=0, must-revalidate

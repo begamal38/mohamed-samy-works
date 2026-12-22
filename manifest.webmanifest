@@ -5,10 +5,9 @@
   "description": "Civil engineer and interior designer in Egypt crafting residential and commercial spaces across Beni Suef, Sheikh Zayed, and Cairo.",
   "lang": "en",
   "dir": "ltr",
-  "start_url": "/?source=pwa",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#101010",
   "theme_color": "#E61E1E",
   "categories": [
@@ -42,7 +41,8 @@
       "icons": [
         {
           "src": "/icon-192.png",
-          "sizes": "192x192"
+          "sizes": "192x192",
+          "type": "image/png"
         }
       ]
     },
@@ -52,9 +52,33 @@
       "icons": [
         {
           "src": "/icon-192.png",
-          "sizes": "192x192"
+          "sizes": "192x192",
+          "type": "image/png"
         }
       ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/v2/app/works-narrow.webp",
+      "sizes": "721x1442",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Executed projects"
+    },
+    {
+      "src": "/assets/v2/app/project-narrow.webp",
+      "sizes": "721x1442",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Project photos"
+    },
+    {
+      "src": "/assets/v2/app/home-wide.webp",
+      "sizes": "1280x800",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Home"
     }
   ]
 }

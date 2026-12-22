@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
@@ -413,5 +414,29 @@ ${PROJECTS.map(
 ${SUMMARY_AR}
 `;
 writeIfChanged(path.join(ROOT, 'llms.txt'), llmsTxt);
+
+// 6. Stamp sw.js: the list of files the installed app keeps for offline use, and a version that changes with them
+const iconNames = new Set([...updatedIndex.matchAll(/data-lucide="([a-z0-9-]+)"/g)].map((m) => m[1]));
+const iconSource = fs.readFileSync(path.join(ROOT, 'tools/icons.js'), 'utf8');
+for (const name of iconNames) {
+  const pascal = name.replace(/(^|-)(\w)/g, (_, __, c) => c.toUpperCase());
+  if (!new RegExp(`\\b${pascal}\\b`).test(iconSource)) throw new Error(`Icon "${name}" is missing from tools/icons.js; add it and rebuild (README, "Icons")`);
+}
+const shellAssets = [...updatedIndex.matchAll(/["'(](\/assets\/(?:v2\/)?(?:fonts\/)?[\w.-]+\.(?:css|js|woff2)|\/assets\/samy_logo_dark\.webp)["')]/g)].map((m) => m[1]);
+const covers = PROJECTS.map((p) => '/assets/v2/sm/' + path.basename(p.image));
+const posters = CAMPAIGNS.map((c) => c.thumb).filter(Boolean);
+const heroes = ['/assets/v2/sm/after8_real_1.webp', '/assets/v2/sm/samy_home_hero.webp'];
+const offline = ['/', '/manifest.webmanifest', '/icon-192.png', ...new Set([...shellAssets, ...heroes, ...covers, ...posters])];
+const hash = crypto.createHash('sha256');
+for (const f of offline) {
+  const file = path.join(ROOT, f === '/' ? 'index.html' : f);
+  if (!fs.existsSync(file)) throw new Error(`sw.js: ${f} does not exist`);
+  hash.update(f).update(fs.readFileSync(file));
+}
+const swPath = path.join(ROOT, 'sw.js');
+const sw = fs.readFileSync(swPath, 'utf8')
+  .replace(/^const VERSION = .*$/m, `const VERSION = '${hash.digest('hex').slice(0, 12)}';`)
+  .replace(/^const FILES = \[[\s\S]*?\];$/m, () => `const FILES = [\n${offline.map((f) => `  '${f}',`).join('\n')}\n];`);
+writeIfChanged(swPath, sw);
 
 console.log(`Generated ${writtenFiles.length} HTML files (${PROJECTS.length} projects + 4 views + index.html), sitemap.xml (${sitemapEntries.length} URLs), and llms.txt.`);
