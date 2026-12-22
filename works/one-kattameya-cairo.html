@@ -218,6 +218,7 @@
       #main-header nav > a, #main-header nav > div > a, #main-header a { white-space: nowrap; }
       #main-header .nav-dd-menu a { white-space: normal; }
     }
+    @media (min-width: 768px) and (max-width: 819px) { #main-header nav { gap: .8rem; letter-spacing: .02em; font-size: .6875rem; } }
     /* A phone held sideways is short and loses the notch on both sides: it keeps the phone menu */
     @media (min-width: 768px) and (max-height: 500px) {
       #main-header nav { display: none; }
@@ -225,7 +226,7 @@
       #mobile-menu:not(.hidden) { display: block; max-height: calc(100dvh - 4rem); overflow-y: auto; }
     }
     /* Below desktop width the gallery bar keeps the project's name instead of cutting it to one letter */
-    @media (max-width: 1023px) { #modal-category, #modal-location { display: none; } }
+    @media (max-width: 1279px) { #modal-category, #modal-location { display: none; } }
     @media (display-mode: standalone) {
       body { overscroll-behavior-y: none; }
       /* Installed iPhone app: the status bar is translucent, so paint the brand red behind the clock */

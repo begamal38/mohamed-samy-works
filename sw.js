@@ -1,7 +1,7 @@
 // Offline copy of the site for the installed app. The two lines below are stamped by tools/build-pages.mjs.
 // Pages always come from the network first, so a release shows on the very next open; the saved copy is only
 // used when there is no connection (or it is dead for 8 seconds). Every address boots from index.html.
-const VERSION = 'a243a261c1a9';
+const VERSION = '2fbbc3a2f479';
 const FILES = [
   '/',
   '/manifest.webmanifest',
