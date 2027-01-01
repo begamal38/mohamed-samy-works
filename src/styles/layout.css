@@ -100,12 +100,11 @@ main { padding-top: calc(var(--header) + var(--safe-top)); }
 
 .signature { display: inline-flex; align-items: center; gap: .625rem; min-height: 2.75rem; white-space: nowrap; }
 .signature span { font-size: .6875rem; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
-.signature b {
-  font-family: 'Cintarini', cursive; font-weight: 400; font-size: 1.125rem; line-height: 1.8; padding-block: .14em;
-  background: linear-gradient(105deg, var(--red) 40%, #fff 50%, var(--red) 60%) 100% 50% / 260% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
-  -webkit-text-stroke: .4px rgb(255 30 30 / .75); paint-order: stroke fill; transition: background-position .9s ease;
-}
-@media (hover: hover) { .signature:hover b { background-position: 0 50%; } .signature:hover span { color: var(--white); } }
+/* His signature is a drawing, the same one as on his own site, in this site's red: each stroke in a window of its own (pages/signature.html) */
+.signature b { position: relative; flex: none; height: 2.625rem; aspect-ratio: 3.0006; color: var(--red); transition: color .35s ease; }
+.signature i { position: absolute; overflow: hidden; }
+.signature svg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; fill: currentColor; }
+@media (hover: hover) { .signature:hover b, .signature:hover span { color: var(--white); } }
 
 /* A plain dark ring, not a blurred shadow: painting the blur froze Safari's engine for 450 ms in the first swipe */
 #wa-fab { position: fixed; z-index: 15; right: calc(1rem + env(safe-area-inset-right)); bottom: calc(1rem + env(safe-area-inset-bottom)); box-shadow: 0 0 0 4px rgb(16 16 16 / .8); transition: transform .35s var(--settle), opacity .25s ease, visibility .35s; }

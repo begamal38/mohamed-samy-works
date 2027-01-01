@@ -1,6 +1,6 @@
 import { startFilters } from './filters.js';
 import { startHeader } from './header.js';
-import { watchReveals } from './reveal.js';
+import { watchReveals, watchSignature } from './reveal.js';
 import { startRouter } from './router.js';
 import { startScene } from './scene.js';
 import { startScroll } from './scroll.js';
@@ -10,6 +10,7 @@ startFilters();
 startRouter();
 startScroll();
 watchReveals();
+watchSignature();
 
 const later = (fn) => (document.readyState === 'complete' ? fn() : window.addEventListener('load', fn, { once: true }));
 // The building loads after the page and its first photograph, so it never competes with them

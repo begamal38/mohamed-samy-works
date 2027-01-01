@@ -53,3 +53,16 @@ export function prepareReveals(view) {
     seen.observe(el);
   }
 }
+
+// The signature at the foot of the page writes itself the first time it is reached
+export function watchSignature() {
+  const name = document.querySelector('.signature b');
+  if (still || !name) return;
+  name.classList.add('is-unwritten');
+  const reached = new IntersectionObserver(([{ isIntersecting }]) => {
+    if (!isIntersecting) return;
+    reached.disconnect();
+    name.classList.add('is-written');
+  }, { threshold: 1 });
+  reached.observe(name);
+}

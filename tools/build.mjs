@@ -80,6 +80,7 @@ const shared = {
   ...counts,
   site: SITE,
   css: CSS,
+  signature: read('pages/signature.html').trim(),
   year: new Date().getFullYear(),
   'hero-sizes': HERO_SIZES,
   'summary-ar': SUMMARY_AR,
@@ -202,7 +203,7 @@ write('404.html', fill(read('pages/404.html'), { ...shared, generated: GENERATED
 const offline = [
   '/', '/manifest.webmanifest', '/icon-192.png', CSS,
   ...Object.keys(modules).map((name) => `${CODE}/${name}`),
-  '/assets/v2/three-r128.min.js', '/assets/fonts/inter-latin-var-5.3.2.woff2', '/assets/fonts/Cintarini.woff2',
+  '/assets/v2/three-r128.min.js', '/assets/fonts/inter-latin-var-5.3.2.woff2',
   '/assets/samy_logo_dark.webp', '/assets/v2/sm/samy_home_hero.webp',
   ...PROJECTS.map((p) => draw.small(draw.photo(p, 0).file)),
   ...VIDEOS.map(draw.videoStill),

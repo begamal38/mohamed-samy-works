@@ -13,6 +13,8 @@ Read `README.md` for the map and the commands. Work on a branch, look at its pre
 - Status bar colour is the brand red, never near-black in light mode (the phone's clock is black there).
 - On a phone a list is an overview: picture and name. Details are one tap away.
 
+- "Transcending" and the signature in the footer credit: the signature is a drawing (`src/pages/signature.html`, written by `brand/client-signature.py` in the begamal repository), never a font.
+
 ## Motion and scroll
 - `scroll.js` is the only listener of the scroll and the only one that measures the page. Everything else subscribes with `onScroll` and gets ready numbers. Never read `getBoundingClientRect`, `scrollHeight` or `offsetTop` while the page is moving.
 - The camera's walk round the building is tied to the chapters (`data-chapter`) and to the menu order (`WALKS` in `scene.js`). A new section gets a `data-chapter` name; the progress line and the camera follow by themselves.

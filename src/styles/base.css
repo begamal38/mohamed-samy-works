@@ -1,6 +1,5 @@
 /* Mohamed Samy Works. Near-black, white, one red. Inter, light for what is said and semibold for what it is about. */
 @font-face { font-family: 'Inter'; src: url('/assets/fonts/inter-latin-var-5.3.2.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: 'Cintarini'; src: url('/assets/fonts/Cintarini.woff2') format('woff2'); font-weight: 400; font-display: swap; }
 
 :root {
   --ground: #101010;
