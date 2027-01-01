@@ -48,7 +48,7 @@ export function writeInk(canvas, viewBox, strokes, nib, onDone) {
   let now = 0;
   const step = (time) => {
     // a busy moment on the page slows the hand for a frame; it never makes it jump
-    if (last) now += Math.min(0.034, (time - last) / 1000);
+    if (last) now += Math.min(0.05, (time - last) / 1000);
     last = time;
     draw(now);
     if (now >= end) {
