@@ -68,7 +68,7 @@ export function watchSignature() {
   const reached = new IntersectionObserver(([{ isIntersecting }]) => {
     if (!isIntersecting) return;
     reached.disconnect();
-    writeInk(canvas, drawing.getAttribute('viewBox'), PEN.map((stroke, i) => ({ ...stroke, d: inks[i] })), 9, () => canvas.remove());
+    writeInk(canvas, drawing.getAttribute('viewBox'), PEN.map((stroke, i) => ({ ...stroke, d: inks[i] })), () => canvas.remove());
   }, { threshold: 1 });
   reached.observe(name);
 }

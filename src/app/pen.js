@@ -4,7 +4,7 @@
  * its own the size of the name, so nothing else on the page is painted again while it runs.
  * The same engine as on his own site (src/lib/pen.ts in the begamal repository).
  */
-export function writeInk(canvas, viewBox, strokes, nib, onDone) {
+export function writeInk(canvas, viewBox, strokes, onDone) {
   const ctx = canvas.getContext('2d');
   const [x, y, w] = viewBox.split(' ').map(Number);
   if (!ctx || typeof Path2D === 'undefined') {
@@ -16,9 +16,17 @@ export function writeInk(canvas, viewBox, strokes, nib, onDone) {
   canvas.height = Math.round(canvas.clientHeight * scale);
   const k = canvas.width / w;
   const colour = getComputedStyle(canvas).color;
-  const ready = strokes.map((s) => ({ ...s, ink: new Path2D(s.d), way: new Path2D(s.road) }));
+  const ready = strokes.map((s) => {
+    // the pen's road, unpacked: x, y and the width of the nib there, each written as a step from the one before, in tenths
+    const points = [];
+    let at = [0, 0, 0];
+    for (let i = 0; i < s.pen.length; i += 3) {
+      at = [at[0] + s.pen[i], at[1] + s.pen[i + 1], at[2] + s.pen[i + 2]];
+      points.push([at[0] / 10, at[1] / 10, at[2] / 10]);
+    }
+    return { ...s, ink: new Path2D(s.d), points };
+  });
   const end = Math.max(...strokes.map((s) => s.start + s.time));
-  ctx.lineWidth = nib;
   ctx.lineCap = 'round';
   ctx.lineJoin = 'round';
 
@@ -34,8 +42,18 @@ export function writeInk(canvas, viewBox, strokes, nib, onDone) {
     ctx.fillStyle = ctx.strokeStyle = colour;
     const moving = ready.find((s) => now >= s.start && now < s.start + s.time);
     if (moving) {
-      ctx.setLineDash([moving.length * covered(moving, now), moving.length * 4]);
-      ctx.stroke(moving.way);
+      const { points } = moving;
+      const reach = covered(moving, now) * (points.length - 1);
+      for (let i = 0; i < reach; i++) {
+        const [ax, ay, aw] = points[i];
+        const [bx, by, bw] = points[i + 1];
+        const part = Math.min(1, reach - i);
+        ctx.lineWidth = (aw + bw) / 2;
+        ctx.beginPath();
+        ctx.moveTo(ax, ay);
+        ctx.lineTo(ax + (bx - ax) * part, ay + (by - ay) * part);
+        ctx.stroke();
+      }
       ctx.globalCompositeOperation = 'source-in';
       ctx.fill(moving.ink);
       ctx.globalCompositeOperation = 'source-over';
