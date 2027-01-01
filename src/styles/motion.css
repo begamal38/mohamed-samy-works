@@ -21,7 +21,7 @@
 
 /* The signature is written once, stroke by stroke, when the foot of the page is reached: a window opens in the direction of the hand
    while the stroke inside it moves back by the same amount. Set up by reveal.js. */
-.is-unwritten i, .is-unwritten svg { animation: write-y var(--t) cubic-bezier(.45, .05, .4, .95) var(--d) both paused; }
+.is-unwritten i, .is-unwritten svg { animation: write-y var(--t) cubic-bezier(.45, .05, .4, .95) var(--d) backwards paused; }
 .is-unwritten svg { animation-name: write-y-back; }
 .is-unwritten .x { animation-name: write-x; }
 .is-unwritten .x svg { animation-name: write-x-back; }

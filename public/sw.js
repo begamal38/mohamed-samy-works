@@ -1,12 +1,12 @@
 // Offline copy of the site for the installed app. The two lines below are stamped by tools/build.mjs.
 // Pages always come from the network first, so a release shows on the very next open; the saved copy is only
 // used when there is no connection (or it is dead for 8 seconds). Every address boots from index.html.
-const VERSION = 'fe1d778d05';
+const VERSION = '5f7164447b';
 const FILES = [
   '/',
   '/manifest.webmanifest',
   '/icon-192.png',
-  '/assets/site/f7bed8b3c8.css',
+  '/assets/site/a694106a2a.css',
   '/assets/site/d52a05caac/app/filters.js',
   '/assets/site/d52a05caac/app/header.js',
   '/assets/site/d52a05caac/app/main.js',
