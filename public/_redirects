@@ -3,3 +3,9 @@
 /vision    /method  301
 /projects  /works   301
 /works/al-narges-zayed  /works/al-narges-new-cairo  301
+
+# Working files that earlier releases published by mistake: the host keeps old copies for a while
+/README.md           /  302
+/in.css              /  302
+/tailwind.config.js  /  302
+/tools/*             /  302
