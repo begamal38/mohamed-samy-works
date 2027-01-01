@@ -1,0 +1,91 @@
+// Site videos from the Mohamed Samy Works Facebook page, newest first. hook is the post's own caption, as posted.
+// fb: the id in the post's address. Its picture is public/assets/v2/camp/<fb>.webp,
+// or the file named in still (a replaced picture needs a new name: browsers keep the old one for a year).
+// wide: filmed on its side, so the player opens wide.
+// noEmbed: Facebook refuses to play it on another site (music rights), so its card opens the post instead.
+// project: id of the project the video belongs to, when there is one.
+
+export const VIDEOS = [
+  {
+    date: 'Nov 2026',
+    tag: 'Site Advice',
+    title: 'Foundation First',
+    hook: 'قبل ما تشطب شقتك… أغلى حاجة ممكن تعملها هي إنك توفر في التأسيس',
+    desc: 'Why cutting corners on plastering and rough-ins costs you twice, and why every handover is checked with pen and ruler.',
+    fb: '1703244381521862',
+  },
+  {
+    date: 'Oct 2026',
+    tag: 'New Project',
+    title: 'A New Villa, Day One',
+    hook: 'كل فيلا عظيمة بتبدأ بخطوة.. وإحنا هنا بنبدأ حكاية جديدة',
+    desc: 'The start of a new villa in Beni Suef, followed from the foundation stage onward.',
+    fb: '2153455455244741',
+    still: '2153455455244741-2',
+    noEmbed: true,
+  },
+  {
+    date: 'Sep 2026',
+    tag: 'Project Reveal',
+    title: 'After 8 — The Reveal',
+    hook: 'After 8 — a bold architectural identity, shaped through curves, contrast, and light.',
+    desc: 'The finished café, flowing between the indoor bar and the skylit atrium.',
+    fb: '1664342581780808',
+    project: 'after-8-cafe',
+  },
+  {
+    date: 'Aug 2026',
+    tag: 'Craft',
+    title: 'Mega Slab, Step by Step',
+    hook: 'لما البلاطة تبقى بالحجم ده… غلطة واحدة ممكن تبوّظ شكل المكان كله',
+    desc: 'How large-format porcelain is measured, levelled and installed on site.',
+    fb: '1371888748344970',
+    noEmbed: true,
+  },
+  {
+    date: 'Jul 2026',
+    tag: 'Handover',
+    title: 'Decide Once, Finish Right',
+    hook: '96% من الناس بيغيروا رأيهم في التشطيب 3 مرات... إحنا خليناها مرة واحدة وصح',
+    desc: 'Every detail of the apartment studied before work starts, so the result matches the agreement.',
+    fb: '1899676780706000',
+    wide: true,
+  },
+  {
+    date: 'Apr 2026',
+    tag: 'Craft',
+    title: 'Large Formats on the Nile Corniche',
+    hook: 'الناس كلها بتخاف من البورسلين المقاسات الكبيره… المشكلة في اللي بينفذ',
+    desc: '120×180 floor slabs and 80×160 bathroom walls executed on Kornish El Nile, Beni Suef.',
+    fb: '916669524493963',
+  },
+  {
+    date: 'Jan 2026',
+    tag: 'Latest Work',
+    title: 'Sage & Peach Kitchen',
+    hook: 'From our latest works with @kabine_woodworks',
+    desc: 'A two-tone kitchen walkthrough, built with joinery partner Kabine Woodworks.',
+    fb: '1543283100267594',
+    noEmbed: true,
+    project: 'sage-peach-kitchen',
+  },
+  {
+    date: 'Jan 2026',
+    tag: 'Site Advice',
+    title: '4 Points Before You Finish',
+    hook: 'قبل ما تشطب شقتك… خد بالك من الأربع نقاط دول',
+    desc: 'Plastering first, an engineer on site, simplicity, and lighting distribution.',
+    fb: '1461240472234773',
+    wide: true,
+  },
+  {
+    date: 'Dec 2025',
+    tag: 'Raw to Handover',
+    title: '45 Days in Mokattam',
+    hook: '45 يوم غيّروا شكل المكان بالكامل!',
+    desc: 'A 60 m² apartment taken from raw brick to a finished home, within the client’s budget.',
+    fb: '821792230828946',
+    wide: true,
+    project: 'mokattam-cairo',
+  },
+];

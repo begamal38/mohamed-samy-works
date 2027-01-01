@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+{{generated}}
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{{title}}</title>
+  <meta name="description" content="{{desc}}" />
+  <meta name="author" content="Mohamed Samy Works" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="color-scheme" content="dark" />
+  <!-- Status bar: Android in light mode draws a black clock on it, so it is the brand red in both modes, never near-black -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#E61E1E" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#C91212" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Samy Works" />
+  <link rel="canonical" href="{{url}}" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mohamed Samy Works" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_EG" />
+  <meta property="og:url" content="{{url}}" />
+  <meta property="og:title" content="{{title}}" />
+  <meta property="og:description" content="{{desc}}" />
+  <meta property="og:image" content="{{site}}/assets/v2/og-logo.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mohamed Samy Works logo" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-var-5.3.2.woff2" crossorigin />
+  {{preload}}
+  <link rel="stylesheet" href="{{css}}" />
+  {{modules}}
+  <script type="application/ld+json">{{schema}}</script>
+</head>
+<body data-page="{{page}}">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="mood" aria-hidden="true"></div>
+  <div class="drafting-grid" aria-hidden="true"></div>
+
+{{header}}
+  <main id="main">
+{{home}}
+{{works}}
+{{campaigns}}
+{{method}}
+{{about}}
+  </main>
+{{footer}}
+  <a id="wa-fab" class="btn btn--red wa" href="{{wa:general}}" target="_blank" rel="noopener" aria-label="Consult on WhatsApp">{{wa-icon}}<span>WhatsApp</span></a>
+
+{{viewer}}
+{{player}}
+</body>
+</html>

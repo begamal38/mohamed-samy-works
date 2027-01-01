@@ -1,0 +1,115 @@
+/* Mohamed Samy Works. Near-black, white, one red. Inter, light for what is said and semibold for what it is about. */
+@font-face { font-family: 'Inter'; src: url('/assets/fonts/inter-latin-var-5.3.2.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Cintarini'; src: url('/assets/fonts/Cintarini.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+
+:root {
+  --ground: #101010;
+  --raised: #181818;
+  --red: #ff1e1e;
+  --red-fill: #e61e1e; /* behind white text: 4.6:1 */
+  --white: #fff;
+  --soft: #d4d4d4;
+  --quiet: #a3a3a3;
+  --line: rgb(255 255 255 / .13);
+  --header: 4rem;
+  --safe-top: env(safe-area-inset-top);
+  --settle: cubic-bezier(.2, .8, .2, 1);
+  --sweep: cubic-bezier(.77, 0, .18, 1);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html {
+  background: var(--ground);
+  color: var(--white);
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+  scroll-padding-top: calc(var(--header) + 1rem);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+body { overflow-x: clip; }
+html.is-locked, html.is-locked body { overflow: hidden; }
+img, svg, canvas { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+a, button, summary, select { -webkit-tap-highlight-color: transparent; }
+button, select { font: inherit; color: inherit; background: none; border: 0; padding: 0; border-radius: 0; cursor: pointer; }
+ul, ol { list-style: none; padding: 0; }
+h1, h2, h3, strong { font-weight: 300; }
+b { font-weight: 600; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; border-radius: 2px; }
+::selection { background: var(--red-fill); color: var(--white); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (pointer: fine) {
+  html, .works-menu__list, #viewer-sheet, #viewer-grid, #viewer-strip { scrollbar-width: thin; scrollbar-color: #3a3a3a transparent; }
+}
+
+/* ---------- Type ---------- */
+
+.red { color: var(--red); }
+.eyebrow { font-size: .6875rem; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--red); }
+.display { font-size: clamp(2.35rem, 9.6vw, 3.5rem); font-weight: 200; line-height: 1.06; letter-spacing: -.025em; }
+h1, h2 { font-size: clamp(1.875rem, 4vw, 3rem); font-weight: 200; line-height: 1.12; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.625rem, 3.2vw, 2.25rem); }
+.lead { font-size: clamp(1rem, 1.35vw, 1.125rem); font-weight: 300; line-height: 1.65; color: var(--soft); }
+.lead b, .text b { font-weight: 500; color: var(--white); }
+.text { font-size: .9375rem; line-height: 1.7; color: var(--soft); }
+.text--lead { font-size: 1.125rem; font-weight: 300; }
+.text a { color: var(--white); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
+.meta { font-size: .75rem; letter-spacing: .04em; color: var(--quiet); }
+.count { display: flex; align-items: center; gap: .75rem; font-size: .6875rem; font-weight: 600; letter-spacing: .16em; font-variant-numeric: tabular-nums; color: var(--red); }
+.count::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+/* ---------- Pieces used everywhere ---------- */
+
+.icon { width: 1.125em; height: 1.125em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.icon--mark { fill: currentColor; stroke: none; }
+.frame { position: relative; display: block; overflow: hidden; background: var(--raised); border-radius: .375rem; }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+  min-height: 3rem; padding: .75rem 1.5rem; border-radius: 99px; border: 1px solid transparent;
+  font-size: .8125rem; font-weight: 600; letter-spacing: .04em; white-space: nowrap;
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease, transform .2s var(--settle);
+}
+.btn:active { transform: scale(.97); }
+.btn--small { min-height: 2.5rem; padding: .5rem 1.125rem; }
+.btn--white { background: var(--white); color: #000; }
+.btn--red { background: var(--red-fill); color: var(--white); }
+.btn--line { border-color: rgb(255 255 255 / .22); background: rgb(16 16 16 / .6); }
+@media (hover: hover) {
+  .btn--white:hover { background: var(--red-fill); color: var(--white); }
+  .btn--red:hover { background: var(--white); color: #000; }
+  .btn--line:hover { border-color: var(--red); }
+}
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+@media (max-width: 479px) { .hero .btn, .studio .btn { flex: 1 1 auto; } }
+
+.caption { display: flex; align-items: baseline; gap: .75rem; margin-top: .875rem; font-size: .8125rem; color: var(--quiet); }
+.caption b { color: var(--white); font-weight: 500; }
+.caption .icon { margin-left: auto; align-self: center; color: var(--red); }
+
+.go { display: inline-flex; align-items: center; gap: .5rem; font-size: .8125rem; font-weight: 500; }
+.go .icon { color: var(--red); transition: transform .35s var(--settle); }
+@media (hover: hover) { a:hover .go .icon, a.go:hover .icon { transform: translate(3px, -3px); } }
+
+.figures { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+.figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: .375rem; padding: 1.125rem .75rem 1.125rem 0; }
+.figures > div + div { border-left: 1px solid var(--line); padding-left: clamp(.75rem, 2vw, 1.25rem); }
+.figures dd { font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 200; line-height: 1; }
+.figures dt { font-size: .75rem; line-height: 1.35; color: var(--quiet); }
+
+/* WhatsApp: three dots type inside the bubble on hover, and once when the phone button first appears */
+.wa-icon { position: relative; display: inline-flex; font-size: 1rem; }
+.wa-icon > span { position: absolute; inset: 0 0 1px; display: flex; align-items: center; justify-content: center; gap: 1.5px; }
+.wa-icon i { width: 2px; height: 2px; border-radius: 50%; background: currentColor; opacity: 0; }
+.wa-icon i:nth-child(2) { animation-delay: .15s !important; }
+.wa-icon i:nth-child(3) { animation-delay: .3s !important; }
+@keyframes typing { 0%, 100% { opacity: 0; } 30% { opacity: 1; } 60% { opacity: .35; } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .wa:hover .wa-icon i { animation: typing 1.05s ease-in-out infinite; } }
+@media (prefers-reduced-motion: no-preference) { .wa.is-typing .wa-icon i { animation: typing 1.05s ease-in-out 2; } }

@@ -1,0 +1,27 @@
+    <div data-view="works"{{hidden:works}}>
+      <section class="wrap page" data-chapter="Works">
+        <header class="page__head">
+          <div>
+            <p class="eyebrow">Executed projects</p>
+            <h1>Where Ideas Become <b>Spaces</b></h1>
+            <p class="text">Filter by sector or city, then open a project for its photographs, its materials and the problem solved on site.</p>
+          </div>
+          <div class="filters" id="filters">
+            <button type="button" data-category="" aria-pressed="true">All {{projects}}</button>
+            <button type="button" data-category="Residential" aria-pressed="false">Residential {{count:Residential}}</button>
+            <button type="button" data-category="Commercial" aria-pressed="false">Commercial {{count:Commercial}}</button>
+            <label><span class="sr-only">City</span>
+              <select id="city-filter">
+                <option value="">All cities</option>
+                <option value="Beni Suef">Beni Suef ({{count:Beni Suef}})</option>
+                <option value="Cairo">Cairo ({{count:Cairo}})</option>
+                <option value="Sheikh Zayed">Sheikh Zayed ({{count:Sheikh Zayed}})</option>
+              </select>{{icon:chevron-down}}
+            </label>
+          </div>
+        </header>
+        <div class="cards" id="project-cards">{{cards}}</div>
+        <p class="no-match" id="no-match" hidden>No project matches both filters. <button type="button" id="reset-filters">Show all {{projects}}</button></p>
+      </section>
+      {{next:campaigns}}
+    </div>

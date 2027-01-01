@@ -1,0 +1,41 @@
+  <header id="site-header">
+    <div class="wrap header__row">
+      <a href="/" class="header__logo" aria-label="Mohamed Samy Works, home">
+        <img src="/assets/samy_logo_dark.webp" alt="Mohamed Samy Works" width="140" height="50" />
+      </a>
+      <span id="chapter-name" aria-hidden="true"></span>
+
+      <nav class="header__nav" aria-label="Main">
+        <a href="/" data-route="home">Home</a>
+        <div class="works-menu" id="works-menu">
+          <a href="/works" data-route="works">Works {{icon:chevron-down}}</a>
+          <div class="works-menu__panel">
+            <div class="works-menu__list">{{menu-projects}}</div>
+            <a href="/works" class="works-menu__all">All {{projects}} projects {{icon:arrow-right}}</a>
+          </div>
+        </div>
+        <a href="/campaigns" data-route="campaigns">Campaigns</a>
+        <a href="/method" data-route="method">Method</a>
+        <a href="/about" data-route="about">About &amp; Contact</a>
+      </nav>
+
+      <a class="btn btn--white btn--small header__cta wa" href="{{wa:general}}" target="_blank" rel="noopener">{{wa-icon}}<span>Start a project</span></a>
+      <button id="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="phone-menu">{{icon:menu}}{{icon:x}}</button>
+    </div>
+    <div id="progress" aria-hidden="true"><i></i></div>
+
+    <nav id="phone-menu" aria-label="Phone menu" hidden>
+      <a href="/">Home</a>
+      <details>
+        <summary>Works <span>{{projects}}</span>{{icon:chevron-down}}</summary>
+        <div class="phone-menu__projects">
+          <a href="/works">All {{projects}} projects</a>
+          {{phone-projects}}
+        </div>
+      </details>
+      <a href="/campaigns">Campaigns</a>
+      <a href="/method">Method</a>
+      <a href="/about">About &amp; Contact</a>
+      <a class="btn btn--red wa" href="{{wa:general}}" target="_blank" rel="noopener">{{wa-icon}}<span>Consult on WhatsApp</span></a>
+    </nav>
+  </header>

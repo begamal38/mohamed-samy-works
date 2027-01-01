@@ -1,0 +1,47 @@
+    <div data-view="about"{{hidden:about}}>
+      <section class="wrap page" data-chapter="About">
+        <p class="eyebrow">The engineer and the studio</p>
+        <h1>About <b>Mohamed Samy</b></h1>
+        <div class="about">
+          <figure class="about__photo">
+            <span class="frame">{{team-photo}}</span>
+            <figcaption class="caption"><b>Eng. Mohamed Samy and the site team</b></figcaption>
+          </figure>
+          <div class="about__bio">
+            <p class="text text--lead"><b>Mohamed Samy</b> is a civil engineer and interior designer based in Beni Suef, Egypt. He runs the structure and the interior of a space as one job.</p>
+            <p class="text">His studio brings more than a decade of finishing and décor experience, as featured in Al Gomhoria Al Youm, to apartments, duplexes, villas, cafés and commercial spaces in Beni Suef, Sheikh Zayed and Cairo.</p>
+            <p class="text">Each project is managed end to end: raw brick inspection, MEP rough-ins and plastering, then lighting, stone and timber joinery, and a handover checked in millimetres.</p>
+            <p class="text">Among the completed works: <a href="/works/after-8-cafe">After 8 Cafe</a>, <a href="/works/buno-cafe">BUNO Cafe</a>, a 60 m² apartment in <a href="/works/mokattam-cairo">Mokattam</a> taken from raw brick to turnkey in 45 days, <a href="/works/pyramids-heights">Pyramids Heights</a> in Sheikh Zayed, <a href="/works/zahraa-el-maadi">Zahraa El-Maadi</a>, <a href="/works/makkah-compound">Makkah Compound</a> and <a href="/works/kornish-beni-suef">Kornish Beni Suef</a>.</p>
+            <p class="text" lang="ar" dir="rtl">{{summary-ar}}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap chapter facts" data-chapter="Press and regions">
+        <div>
+          <p class="eyebrow">Press</p>
+          <a class="press-card" href="https://www.algomhoriaalyoum.com/2024/11/blog-post_28.html" target="_blank" rel="noopener">
+            <b>Al Gomhoria Al Youm</b>
+            <span lang="ar" dir="rtl">محمد سامي: خطواتك الأولى نحو التشطيبات الراقية والديكور العصري</span>
+            <small>November 2024 {{icon:external-link}}</small>
+          </a>
+        </div>
+        <div>
+          <p class="eyebrow">Where we work</p>
+          <dl class="figures">{{regions}}</dl>
+        </div>
+      </section>
+
+      <section class="wrap chapter contact" id="contact" data-chapter="Contact">
+        <div>
+          <p class="eyebrow">Start a project</p>
+          <h2>Planning a space in <b>Beni Suef, Zayed or Cairo?</b></h2>
+          <p class="text">Send the team your project type, city and current stage (raw brick, semi-finished or commercial fit-out) on WhatsApp for an engineering consultation.</p>
+        </div>
+        <div class="contact__ways">
+          <a class="wa" href="{{wa:residential}}" target="_blank" rel="noopener"><span><small>Residential</small>Apartment or villa finishing</span>{{wa-icon}}</a>
+          <a class="wa" href="{{wa:commercial}}" target="_blank" rel="noopener"><span><small>Commercial</small>Café, hospitality or retail</span>{{wa-icon}}</a>
+        </div>
+      </section>
+      {{next:works}}
+    </div>

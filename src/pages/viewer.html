@@ -1,0 +1,27 @@
+  <!-- Project viewer: photographs with zoom, the project sheet beside them -->
+  <div id="viewer" role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="viewer-title" data-project="{{viewer-project}}"{{viewer-hidden}}>
+    <div class="viewer__bar">
+      <p id="viewer-title" class="viewer__title">{{viewer-title}}</p>
+      <button type="button" id="viewer-sheet-button" aria-controls="viewer-sheet" aria-expanded="false">{{icon:info}}<span>Details</span></button>
+      <button type="button" id="viewer-grid-button" aria-pressed="false">{{icon:layout-grid}}<span>All photos</span></button>
+      <a href="/works" id="viewer-close" aria-label="Close the project">{{icon:x}}</a>
+    </div>
+    <div class="viewer__body">
+      <div class="viewer__main">
+        <div id="stage">
+          <img id="stage-photo" alt="{{viewer-alt}}" draggable="false"{{viewer-src}} />
+          <button type="button" id="stage-prev" aria-label="Previous photo">{{icon:chevron-left}}</button>
+          <button type="button" id="stage-next" aria-label="Next photo">{{icon:chevron-right}}</button>
+          <div class="stage__zoom">
+            <button type="button" id="zoom-out" aria-label="Zoom out">{{icon:zoom-out}}</button>
+            <button type="button" id="zoom-reset" aria-label="Back to full photo">100%</button>
+            <button type="button" id="zoom-in" aria-label="Zoom in">{{icon:zoom-in}}</button>
+          </div>
+          <p id="stage-caption" aria-live="polite">{{viewer-caption}}</p>
+        </div>
+        <div id="viewer-grid" hidden>{{viewer-grid}}</div>
+        <div id="viewer-strip">{{viewer-strip}}</div>
+      </div>
+      <aside id="viewer-sheet" aria-label="Project details">{{viewer-sheet}}</aside>
+    </div>
+  </div>
