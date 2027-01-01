@@ -19,18 +19,6 @@
 .is-waiting .count::after { transform: scaleX(0); }
 .is-seen .count::after { transition: transform 1.1s var(--settle) .35s; }
 
-/* The signature is written once, stroke by stroke, when the foot of the page is reached: a window opens in the direction of the hand
-   while the stroke inside it moves back by the same amount. Set up by reveal.js. */
-.is-unwritten i, .is-unwritten svg { animation: write-y var(--t) cubic-bezier(.45, .05, .4, .95) var(--d) backwards paused; }
-.is-unwritten svg { animation-name: write-y-back; }
-.is-unwritten .x { animation-name: write-x; }
-.is-unwritten .x svg { animation-name: write-x-back; }
-.is-unwritten.is-written i, .is-unwritten.is-written svg { animation-play-state: running; }
-@keyframes write-y { from { transform: translateY(-101%); } to { transform: none; } }
-@keyframes write-y-back { from { transform: translateY(101%); } to { transform: none; } }
-@keyframes write-x { from { transform: translateX(-101%) skewX(-16.7deg); } to { transform: translateX(0) skewX(-16.7deg); } }
-@keyframes write-x-back { from { transform: skewX(16.7deg) translateX(101%); } to { transform: skewX(16.7deg) translateX(0); } }
-
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .frame img { transition: transform .9s var(--settle); }
   a:hover > .frame img { transform: scale(1.03); }

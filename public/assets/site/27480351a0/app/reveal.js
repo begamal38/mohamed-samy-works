@@ -1,3 +1,6 @@
+import { PEN } from '../data/pen.js';
+import { writeInk } from './pen.js';
+
 // Photographs below the first screen arrive under drafting blinds, once. What is already on screen is left alone,
 // so nothing flashes, and without this script every picture is simply there.
 const MOODS = { Commercial: ['#000', 0.42], Residential: ['#1e1e1e', 0.5] };
@@ -54,15 +57,18 @@ export function prepareReveals(view) {
   }
 }
 
-// The signature at the foot of the page writes itself the first time it is reached
+// The signature at the foot of the page is written once, the first time it is reached
 export function watchSignature() {
   const name = document.querySelector('.signature b');
   if (still || !name) return;
-  name.classList.add('is-unwritten');
+  const drawing = name.querySelector('svg');
+  const inks = [...drawing.querySelectorAll('path')].map((path) => path.getAttribute('d'));
+  const canvas = document.createElement('canvas');
+  name.prepend(canvas);
   const reached = new IntersectionObserver(([{ isIntersecting }]) => {
     if (!isIntersecting) return;
     reached.disconnect();
-    name.classList.add('is-written');
+    writeInk(canvas, drawing.getAttribute('viewBox'), PEN.map((stroke, i) => ({ ...stroke, d: inks[i] })), 9, () => canvas.remove());
   }, { threshold: 1 });
   reached.observe(name);
 }

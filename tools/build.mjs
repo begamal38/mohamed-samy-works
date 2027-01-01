@@ -59,7 +59,7 @@ for (const v of VIDEOS) {
 const styles = ['base', 'layout', 'pages', 'viewer', 'motion'].map((name) => read('styles', `${name}.css`)).join('\n');
 const modules = {
   ...Object.fromEntries(fs.readdirSync(path.join(SRC, 'app')).sort().map((f) => [`app/${f}`, read('app', f)])),
-  ...Object.fromEntries(['icons.js', 'projects.js', 'site.js', 'videos.js'].map((f) => [`data/${f}`, read('data', f)])),
+  ...Object.fromEntries(['icons.js', 'pen.js', 'projects.js', 'site.js', 'videos.js'].map((f) => [`data/${f}`, read('data', f)])),
 };
 modules['data/site.js'] = meta(modules['data/site.js']);
 fs.rmSync(path.join(PUBLIC, 'assets/site'), { recursive: true, force: true });

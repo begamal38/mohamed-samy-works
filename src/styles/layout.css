@@ -100,10 +100,10 @@ main { padding-top: calc(var(--header) + var(--safe-top)); }
 
 .signature { display: inline-flex; align-items: center; gap: .625rem; min-height: 2.75rem; white-space: nowrap; }
 .signature span { font-size: .6875rem; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; }
-/* His signature is a drawing, the same one as on his own site, in this site's red: each stroke in a window of its own (pages/signature.html) */
+/* His signature is a drawing, the same one as on his own site, in this site's red (pages/signature.html). Written once by app/pen.js. */
 .signature b { position: relative; flex: none; height: 2.625rem; aspect-ratio: 3.0006; color: var(--red); transition: color .35s ease; }
-.signature i { position: absolute; overflow: hidden; }
-.signature svg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; fill: currentColor; }
+.signature svg, .signature canvas { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; fill: currentColor; }
+.signature canvas + svg { visibility: hidden; }
 @media (hover: hover) { .signature:hover b, .signature:hover span { color: var(--white); } }
 
 /* A plain dark ring, not a blurred shadow: painting the blur froze Safari's engine for 450 ms in the first swipe */
